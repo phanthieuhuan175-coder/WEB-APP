@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1795862934131,
+  "updatedAt": 1796009226164,
   "notes": [
+    {
+      "id": "sn_1796009224534_v7ka9",
+      "text": "linh thu 3.12 thì xn 16h 2.12 và 4h 3.12 và 8h 3.12 thu hoạch tbg chỉ định phòng mổ  A. 9h xn ctm sau lần thu 1. 9h 30 xn ctm cd34",
+      "patient": "",
+      "level": "yellow",
+      "intervalMs": 180000,
+      "createdAt": 1796009224534,
+      "updatedAt": 1796009224534,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1795661520402_g03ms",
       "text": "aCD4 nhập 7 lần ocnf cd34 nhập 1 lần kahscs",
