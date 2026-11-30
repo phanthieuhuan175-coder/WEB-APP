@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796041138537,
+  "updatedAt": 1796041221798,
   "notes": [
+    {
+      "id": "sn_1796041220078_9bzgu",
+      "text": "Atropin 0.01mg/kg tiêm tĩnh mạch sau irinotecan",
+      "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796041220078,
+      "updatedAt": 1796041220078,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796041136980_64gtv",
       "text": "Metoclopramide 0.1mg/kg x3 lần/ngày",
