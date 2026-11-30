@@ -54,6 +54,28 @@ const DRUGS_CONFIG = [
       }
     ]
   },
+        {
+            name: 'Voriconazol',
+            packaging: '200mg/Viên',
+            doses: [
+                {
+                    label: 'liều nạp',
+                    dosePerKg: 9,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 2 lần cách nhau 12h hòa NaCl 0.9%',
+                    note: 'truyền 90p'
+                },
+                {
+                    label: 'liều duy trì',
+                    dosePerKg: 8,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 2 lần/ngày hòa NaCl 0.9%',
+                    note: 'truyền 90p'
+                }
+            ]
+        },  
   {
     name: 'Caspofungin',
     basis: 'm2', // Đánh dấu tính theo mét vuông da (bỏ trống sẽ mặc định tính theo kg)
