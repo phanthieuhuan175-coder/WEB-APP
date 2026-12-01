@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796117841832,
+  "updatedAt": 1796118931435,
   "notes": [
     {
       "id": "sn_1796117781765_yptjr",
@@ -37,12 +37,12 @@
     },
     {
       "id": "sn_1796086960027_u92xt",
-      "text": "16h ctm dgd ca,. 6h ctm cd34.",
+      "text": "Duy Khánh 16h ctm dgd ca,. 6h ctm cd34.",
       "patient": "thu ngoại vi",
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796086960027,
-      "updatedAt": 1796087752152,
+      "updatedAt": 1796118930474,
       "completed": false,
       "pinned": false
     },
