@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "updatedAt": 1796117797668,
+  "updatedAt": 1796117836714,
   "notes": [
     {
       "id": "sn_1796117781765_yptjr",
-      "text": "Duy Hùng mai T4 RV mốt  T5 nhận thuốc",
+      "text": "Duy Hùng mai T4 RV mốt  T5 nhận thuốc, Tái khám 11/12",
       "patient": "HỒ VĂN KEN (VS2610773988)",
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796117781765,
-      "updatedAt": 1796117787685,
+      "updatedAt": 1796117835535,
       "completed": false,
       "pinned": false
     },
