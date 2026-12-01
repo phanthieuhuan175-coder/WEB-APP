@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796118931435,
+  "updatedAt": 1796119153733,
   "notes": [
     {
       "id": "sn_1796117781765_yptjr",
@@ -98,17 +98,6 @@
       "intervalMs": 10800000,
       "createdAt": 1795661520402,
       "updatedAt": 1795661520402,
-      "completed": false,
-      "pinned": false
-    },
-    {
-      "id": "sn_1795661408454_vy1n2",
-      "text": "Trẻ van khó thở Tim đều mạch rõ Thở dều Phổi nghe ran ẩm Nghi tràn dịch màng phổi Dấu godet (+-) Thêm xét nghiệm",
-      "patient": "NGÔ QUANG LỘC (VS2610944915)",
-      "level": "blue",
-      "intervalMs": 10800000,
-      "createdAt": 1795661408454,
-      "updatedAt": 1795661408454,
       "completed": false,
       "pinned": false
     },
@@ -213,6 +202,7 @@
     }
   ],
   "deletedIds": {
-    "sn_1793865278075_4ldn8": 1795862933283
+    "sn_1793865278075_4ldn8": 1795862933283,
+    "sn_1795661408454_vy1n2": 1796119152176
   }
 }
