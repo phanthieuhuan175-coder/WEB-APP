@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796086867440,
+  "updatedAt": 1796086960854,
   "notes": [
+    {
+      "id": "sn_1796086960027_u92xt",
+      "text": "16h ctm dgd ca,. 6h ctm cd34.",
+      "patient": "thu ngoại vi",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796086960027,
+      "updatedAt": 1796086960027,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796086866285_9b0vr",
       "text": "phùng bảo hân nhận xét t3 t4",
