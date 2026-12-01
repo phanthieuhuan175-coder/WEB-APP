@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796117739794,
+  "updatedAt": 1796117785261,
   "notes": [
+    {
+      "id": "sn_1796117781765_yptjr",
+      "text": "Duy Hùng mai T4 RV mốt  T5 nhận thuốc",
+      "patient": "HỒ VĂN KEN (VS2610773988)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796117781765,
+      "updatedAt": 1796117781765,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796117647406_fqq2o",
       "text": "Xét nghiệm CTM 6h sáng t6 Thục Trính",
