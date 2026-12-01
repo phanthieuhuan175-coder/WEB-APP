@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796097670752,
+  "updatedAt": 1796117739794,
   "notes": [
+    {
+      "id": "sn_1796117647406_fqq2o",
+      "text": "Xét nghiệm CTM 6h sáng t6 Thục Trính",
+      "patient": "LÙ NGUYÊN KHANG (VS2610883607)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796117647406,
+      "updatedAt": 1796117672156,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796096590117_7r86b",
       "text": "Nguyễn Ngọc Trâm Anh sau hóa chất cho MRI cổ ngực thắt lưng, kèm chọc dịch não tủy trong lần vào viện này luôn",
