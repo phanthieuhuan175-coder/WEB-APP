@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796087754726,
+  "updatedAt": 1796097670752,
   "notes": [
+    {
+      "id": "sn_1796096590117_7r86b",
+      "text": "Nguyễn Ngọc Trâm Anh sau hóa chất cho MRI cổ ngực thắt lưng, kèm chọc dịch não tủy trong lần vào viện này luôn",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796096590117,
+      "updatedAt": 1796096592827,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796086960027_u92xt",
       "text": "16h ctm dgd ca,. 6h ctm cd34.",
