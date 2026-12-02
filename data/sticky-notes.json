@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796200695695,
+  "updatedAt": 1796200888084,
   "notes": [
+    {
+      "id": "sn_1796200886520_nkb0h",
+      "text": "LÙ NGUYÊN KHANH CHO VỀ TÁI KHÁM 21/12",
+      "patient": "NGUYỄN PHƯƠNG LINH (VS2610957138)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796200886520,
+      "updatedAt": 1796200886520,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796200268481_eg2jl",
       "text": "Hoàng Phát bổ sung file excel người cho nhận",
