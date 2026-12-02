@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796179527557,
+  "updatedAt": 1796200269387,
   "notes": [
+    {
+      "id": "sn_1796200268481_eg2jl",
+      "text": "Hoàng Phát bổ sung file excel người cho nhận",
+      "patient": "",
+      "level": "yellow",
+      "intervalMs": 180000,
+      "createdAt": 1796200268481,
+      "updatedAt": 1796200268481,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796178707008_zuuvf",
       "text": "thanh tuyền thứ 5 SA tim",
