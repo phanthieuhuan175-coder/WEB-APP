@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796200269387,
+  "updatedAt": 1796200695695,
   "notes": [
     {
       "id": "sn_1796200268481_eg2jl",
@@ -9,9 +9,9 @@
       "level": "yellow",
       "intervalMs": 180000,
       "createdAt": 1796200268481,
-      "updatedAt": 1796200268481,
+      "updatedAt": 1796200693849,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796178707008_zuuvf",
