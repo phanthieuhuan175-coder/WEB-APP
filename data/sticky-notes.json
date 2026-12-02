@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796119215933,
+  "updatedAt": 1796173595039,
   "notes": [
+    {
+      "id": "sn_1796173593442_dw509",
+      "text": "Fluconazole dạng truyền không cần BBKS",
+      "patient": "NGUYỄN NGỌC MINH MINH (VS2610955308)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796173593442,
+      "updatedAt": 1796173594661,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796117781765_yptjr",
       "text": "Duy Hùng mai T4 RV mốt  T5 nhận thuốc, Tái khám 11/12",
