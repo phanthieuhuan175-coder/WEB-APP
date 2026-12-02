@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796174704092,
+  "updatedAt": 1796178708112,
   "notes": [
+    {
+      "id": "sn_1796178707008_zuuvf",
+      "text": "thanh tuyền thứ 5 SA tim",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796178707008,
+      "updatedAt": 1796178707008,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796173593442_dw509",
       "text": "Fluconazole dạng truyền không cần BBKS",
