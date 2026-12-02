@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796200973412,
+  "updatedAt": 1796205784333,
   "notes": [
+    {
+      "id": "sn_1796205782682_mnp2s",
+      "text": "Xem hồ sơ phạm minh đức làm theo cho duy khánh",
+      "patient": "ĐẶNG HỮU DUY KHÁNH (VS2610950972)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796205782682,
+      "updatedAt": 1796205782682,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796200886520_nkb0h",
       "text": "LÙ NGUYÊN KHANH CHO VỀ TÁI KHÁM 21/12",
