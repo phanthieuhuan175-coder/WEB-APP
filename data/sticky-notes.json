@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796284739535,
+  "updatedAt": 1796285904131,
   "notes": [
+    {
+      "id": "sn_1796285902268_puaeo",
+      "text": "Trần thị Hoa trước ghép",
+      "patient": "HÀ LƯƠNG HOÀI AN (VS2610947123)",
+      "level": "green",
+      "intervalMs": 600000,
+      "createdAt": 1796285902268,
+      "updatedAt": 1796285902268,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796284496699_kes8j",
       "text": "Ghi hồ sơ vin-dime Nhã ĐIển",
