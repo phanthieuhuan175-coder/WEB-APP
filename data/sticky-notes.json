@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796286783870,
+  "updatedAt": 1796286969076,
   "notes": [
     {
       "id": "sn_1796286782873_mwvuc",
@@ -9,9 +9,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796286782873,
-      "updatedAt": 1796286782873,
+      "updatedAt": 1796286967366,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796286768934_zap14",
@@ -20,9 +20,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796286768934,
-      "updatedAt": 1796286768934,
+      "updatedAt": 1796286968423,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796285902268_puaeo",
