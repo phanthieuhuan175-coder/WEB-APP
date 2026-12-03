@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796257212485,
+  "updatedAt": 1796257219139,
   "notes": [
+    {
+      "id": "sn_1796257218242_4y9pe",
+      "text": "chu bin t2 tuần sau xn",
+      "patient": "",
+      "level": "yellow",
+      "intervalMs": 180000,
+      "createdAt": 1796257218242,
+      "updatedAt": 1796257218242,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796205782682_mnp2s",
       "text": "Xem hồ sơ phạm minh đức làm theo cho duy khánh 27/11 8h-11h15",
