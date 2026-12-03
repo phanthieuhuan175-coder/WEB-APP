@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796291682422,
+  "updatedAt": 1796291751056,
   "notes": [
     {
       "id": "sn_1796286782873_mwvuc",
@@ -185,8 +185,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796117647406,
-      "updatedAt": 1796117672156,
-      "completed": false,
+      "updatedAt": 1796291749624,
+      "completed": true,
       "pinned": false
     },
     {
