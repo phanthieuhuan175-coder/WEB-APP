@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796261170842,
+  "updatedAt": 1796261177953,
   "notes": [
+    {
+      "id": "sn_1796261177120_o4zd4",
+      "text": "hoàng phát xạ lọc 350",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796261177120,
+      "updatedAt": 1796261177120,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796258143751_awvfd",
       "text": "gạn tách ghi là khoa truyền máu",
