@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796285904131,
+  "updatedAt": 1796285911449,
   "notes": [
     {
       "id": "sn_1796285902268_puaeo",
@@ -9,9 +9,9 @@
       "level": "green",
       "intervalMs": 600000,
       "createdAt": 1796285902268,
-      "updatedAt": 1796285902268,
+      "updatedAt": 1796285909473,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796284496699_kes8j",
