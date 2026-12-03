@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796294720931,
+  "updatedAt": 1796294827336,
   "notes": [
+    {
+      "id": "sn_1796294826404_gntq6",
+      "text": "chiều mai lh bs lộc sáng t2 đặt sonde",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796294826404,
+      "updatedAt": 1796294826404,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796294719476_6jw5d",
       "text": "Quang Thiện chiều CN sáng t2 xn ctm dgd (16h) ,6h sáng ctm cd34",
