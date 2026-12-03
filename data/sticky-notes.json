@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796271228828,
+  "updatedAt": 1796271601995,
   "notes": [
+    {
+      "id": "sn_1796271600533_xwysr",
+      "text": "15 Gia Bảo ra xét nghiệm, 17 vào thuốc",
+      "patient": "TRẦN DƯƠNG BẢO NGỌC (VS2610951823)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796271600533,
+      "updatedAt": 1796271600533,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796270602805_vpju6",
       "text": "Sốt kéo dài 8 ngày",
