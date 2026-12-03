@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796265815841,
+  "updatedAt": 1796271228828,
   "notes": [
+    {
+      "id": "sn_1796270602805_vpju6",
+      "text": "Sốt kéo dài 8 ngày",
+      "patient": "VÕ NHƯ HOÀNG PHÁT (VS2610968960)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796270602805,
+      "updatedAt": 1796270605593,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796261177120_o4zd4",
       "text": "hoàng phát xạ lọc 350",
