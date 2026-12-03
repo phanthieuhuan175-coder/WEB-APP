@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796257219139,
+  "updatedAt": 1796259664424,
   "notes": [
     {
       "id": "sn_1796257218242_4y9pe",
@@ -9,9 +9,9 @@
       "level": "yellow",
       "intervalMs": 180000,
       "createdAt": 1796257218242,
-      "updatedAt": 1796257218242,
+      "updatedAt": 1796259406304,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796205782682_mnp2s",
@@ -31,9 +31,9 @@
       "level": "yellow",
       "intervalMs": 180000,
       "createdAt": 1796201579956,
-      "updatedAt": 1796201579956,
+      "updatedAt": 1796259408052,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796200886520_nkb0h",
