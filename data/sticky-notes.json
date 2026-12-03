@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796271601995,
+  "updatedAt": 1796271605433,
   "notes": [
     {
       "id": "sn_1796271600533_xwysr",
@@ -9,9 +9,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796271600533,
-      "updatedAt": 1796271600533,
+      "updatedAt": 1796271602351,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796270602805_vpju6",
