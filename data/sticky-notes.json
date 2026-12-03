@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796271605433,
+  "updatedAt": 1796284498600,
   "notes": [
+    {
+      "id": "sn_1796284496699_kes8j",
+      "text": "Ghi hồ sơ vin-dime Nhã ĐIển",
+      "patient": "HOÀNG NGUYÊN NHÃ ĐIỂN (VS2610717348)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796284496699,
+      "updatedAt": 1796284496699,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796271600533_xwysr",
       "text": "15 Gia Bảo ra xét nghiệm, 17 vào thuốc",
