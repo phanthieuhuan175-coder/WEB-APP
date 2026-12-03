@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796285914456,
+  "updatedAt": 1796286770072,
   "notes": [
+    {
+      "id": "sn_1796286768934_zap14",
+      "text": "hồ thị thanh tuyền bỏ neu 4.12,",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796286768934,
+      "updatedAt": 1796286768934,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796285902268_puaeo",
       "text": "Trần thị Hoa trước ghép",
