@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796259664424,
+  "updatedAt": 1796261170842,
   "notes": [
+    {
+      "id": "sn_1796258143751_awvfd",
+      "text": "gạn tách ghi là khoa truyền máu",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796258143751,
+      "updatedAt": 1796258143751,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796257218242_4y9pe",
       "text": "chu bin t2 tuần sau xn",
