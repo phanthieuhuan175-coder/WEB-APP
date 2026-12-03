@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796291774904,
+  "updatedAt": 1796294720931,
   "notes": [
+    {
+      "id": "sn_1796294719476_6jw5d",
+      "text": "Quang Thiện chiều CN sáng t2 xn ctm dgd (16h) ,6h sáng ctm cd34",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796294719476,
+      "updatedAt": 1796294719476,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796286782873_mwvuc",
       "text": "manitol là bỏ vào chai rỗng truyền 30p",
