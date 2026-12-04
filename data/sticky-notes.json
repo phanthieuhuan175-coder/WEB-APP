@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796315383375,
+  "updatedAt": 1796346533558,
   "notes": [
+    {
+      "id": "sn_1796346531902_ih04h",
+      "text": "Diệp bích TK 14/12/2026",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796346531902,
+      "updatedAt": 1796346531902,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796294826404_gntq6",
       "text": "chiều mai lh bs lộc sáng t2 đặt sonde",
