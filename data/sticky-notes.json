@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796373177016,
+  "updatedAt": 1796374703037,
   "notes": [
+    {
+      "id": "sn_1796374700514_hud7t",
+      "text": "Như Ý: Xét nghiệm",
+      "rawText": "như ý thứ 3 xn",
+      "patient": "NGUYỄN THANH TÙNG (VS2610973810)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-08",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796374700514,
+      "updatedAt": 1796374702598,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796372968478_awv2i",
       "text": "test",
