@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796372570261,
+  "updatedAt": 1796372577731,
   "notes": [
     {
       "id": "sn_1796366847240_gvjuc",
@@ -570,13 +570,13 @@
       "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
       "level": "blue",
       "intervalMs": 10800000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796041220078,
-      "updatedAt": 1796041730175,
+      "updatedAt": 1796372571498,
       "completed": false,
       "pinned": false
     },
@@ -587,13 +587,13 @@
       "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
       "level": "blue",
       "intervalMs": 10800000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796041136980,
-      "updatedAt": 1796041729291,
+      "updatedAt": 1796372570490,
       "completed": false,
       "pinned": false
     },
