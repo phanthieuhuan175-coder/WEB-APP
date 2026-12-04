@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796354704160,
+  "updatedAt": 1796356691306,
   "notes": [
+    {
+      "id": "sn_1796356688983_s1nfi",
+      "text": "Thục trinh bàn giao cuối tuần...",
+      "patient": "TRẦN THỤC TRINH (VS2610959341)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796356688983,
+      "updatedAt": 1796356688983,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796354695642_npbcv",
       "text": "Phạm Thanh Hưng Irinitecan+temozolomide",
