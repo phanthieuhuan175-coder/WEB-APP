@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796372961220,
+  "updatedAt": 1796372971334,
   "notes": [
+    {
+      "id": "sn_1796372968478_awv2i",
+      "text": "test",
+      "rawText": "test",
+      "patient": "",
+      "level": "green",
+      "intervalMs": 600000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796372968478,
+      "updatedAt": 1796372970883,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796366847240_gvjuc",
       "text": "Thục Trinh: Xét nghiệm",
