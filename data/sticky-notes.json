@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796357593195,
+  "updatedAt": 1796366365916,
   "notes": [
+    {
+      "id": "sn_1796366364893_h5ggd",
+      "text": "tìm lại tờ ký giữa hội chữ thập đỏ và BV, dể hội chư  thập đỏ chuyển tiền vào bệnh viện",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796366364893,
+      "updatedAt": 1796366364893,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796357532198_hhduu",
       "text": "Thứ 2 xét nghiệm lại Trọng nhân, như ý thứ 3 xn",
