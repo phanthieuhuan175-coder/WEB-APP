@@ -1,6 +1,6 @@
 // =========================================================================
 // CÔNG CỤ: DANH SÁCH CÔNG VIỆC & GHI NHỚ HỌC (GITHUB SYNC + GEMINI AI)
-// Tương thích 2 chiều 100% với Tampermonkey HIS BVTW Huế v3.0.0
+// Tương thích 2 chiều 100% với Tampermonkey HIS BVTW Huế v3.1.0
 // =========================================================================
 
 const GH_REPO = {
@@ -318,6 +318,87 @@ function injectScopedStyles() {
       border-radius: 10px; padding: 9px 11px; font-size: 14px; font-family: inherit;
       resize: vertical; min-height: 62px; color: var(--text-main); background: #FFFFFF;
     }
+    .nv-dp-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.48);
+      z-index: 9999; display: none; align-items: center; justify-content: center;
+      padding: 12px;
+    }
+    .nv-dp-backdrop.open { display: flex; }
+    .nv-dp-modal {
+      width: 340px; max-width: 100%; background: #FFFFFF;
+      border: 2px solid var(--river-deep); border-radius: 14px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.32); overflow: hidden;
+      display: flex; flex-direction: column; color: var(--text-main);
+    }
+    .nv-dp-header {
+      background: var(--river-deep); color: #FFFDF9; padding: 10px 14px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 14px; font-weight: 700;
+    }
+    .nv-dp-close {
+      background: rgba(255,255,255,0.2); border: none; color: #FFFDF9;
+      border-radius: 6px; padding: 2px 8px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .nv-dp-body {
+      padding: 12px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .nv-dp-preview {
+      font-size: 12px; color: var(--text-muted); background: var(--bg-page);
+      border: 1px solid var(--border-soft); border-radius: 8px; padding: 6px 9px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .nv-dp-presets {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px;
+    }
+    .nv-dp-chip {
+      border: 1px solid var(--border-soft); background: var(--bg-page); color: var(--text-main);
+      border-radius: 8px; padding: 6px 4px; font-size: 11.5px; font-weight: 700;
+      cursor: pointer; text-align: center;
+    }
+    .nv-dp-chip.active {
+      background: var(--river-deep); border-color: var(--river-deep); color: #FFFDF9;
+    }
+    .nv-dp-nav {
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .nv-dp-nav-btn {
+      border: 1px solid var(--border-soft); background: #FFFFFF; color: var(--text-main);
+      border-radius: 8px; width: 32px; height: 30px; font-size: 16px; font-weight: 700; cursor: pointer;
+    }
+    .nv-dp-month { font-size: 14px; font-weight: 800; color: var(--text-main); }
+    .nv-dp-weekdays, .nv-dp-grid {
+      display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center;
+    }
+    .nv-dp-weekdays span { font-size: 11.5px; font-weight: 800; color: var(--text-muted); padding: 2px 0; }
+    .nv-dp-weekdays span:last-child { color: #dc2626; }
+    .nv-dp-day {
+      height: 34px; border-radius: 8px; border: 1px solid transparent;
+      background: #FFFFFF; color: var(--text-main); font-size: 13px; font-weight: 600;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+    }
+    .nv-dp-day.other-month { color: #cbd5e1; font-weight: 500; }
+    .nv-dp-day.today { border-color: #0284c7; color: #0369a1; background: #f0f9ff; font-weight: 800; }
+    .nv-dp-day.selected { background: var(--river-deep) !important; color: #FFFDF9 !important; border-color: var(--river-deep) !important; font-weight: 800; }
+    .nv-dp-time-box {
+      border-top: 1px dashed var(--border-soft); padding-top: 8px;
+      display: flex; flex-direction: column; gap: 7px;
+    }
+    .nv-dp-time-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .nv-dp-time-row label { font-size: 12.5px; font-weight: 700; color: var(--text-main); }
+    .nv-dp-time-row input[type="time"] {
+      border: 1px solid var(--border-soft); border-radius: 8px; padding: 5px 8px;
+      font-size: 13px; font-weight: 700; color: var(--text-main); background: #FFFFFF;
+    }
+    .nv-dp-time-chips {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+    }
+    .nv-dp-footer {
+      padding: 10px 12px; background: var(--bg-page); border-top: 1px solid var(--border-soft);
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    }
+    .nv-dp-footer-right { display: flex; gap: 6px; }
   `;
   document.head.appendChild(style);
 }
@@ -511,6 +592,7 @@ export default {
         <input id="nv-search-input" class="nv-search-input" type="search" placeholder="🔍 Tìm tên BN, nội dung, ngày (VD: 11/12)..." />
         <div id="nv-list" class="nv-list"></div>
       </div>
+      <div id="nv-dp-backdrop" class="nv-dp-backdrop"></div>
     `;
 
     const statusPill = container.querySelector('#nv-status-pill');
@@ -544,6 +626,256 @@ export default {
     const cntDoneEl = container.querySelector('#nv-cnt-done');
     const searchInput = container.querySelector('#nv-search-input');
     const listEl = container.querySelector('#nv-list');
+    const dpBackdrop = container.querySelector('#nv-dp-backdrop');
+    let dpState = null;
+
+    function addDaysStr(offset) {
+      const d = new Date();
+      d.setDate(d.getDate() + offset);
+      return getLocalDateStr(d);
+    }
+
+    function closeDateModal() {
+      dpState = null;
+      dpBackdrop.classList.remove('open');
+      dpBackdrop.innerHTML = '';
+    }
+
+    function commitDateModal() {
+      if (!dpState) return;
+      const target = notes.find(n => n.id === dpState.noteId);
+      if (!target) { closeDateModal(); return; }
+      target.dueDate = normalizeDateStr(dpState.selectedDate);
+      target.dueTime = target.dueDate ? normalizeTimeStr(dpState.selectedTime) : null;
+      if (target.dueDate) target.category = 'task';
+      target.updatedAt = Date.now();
+      closeDateModal();
+      saveLocal();
+      renderList();
+      showToast(target.dueDate ? `Đã đặt hạn ${formatShortDate(target.dueDate)}${target.dueTime ? ' ' + target.dueTime : ''} ✓` : 'Đã xóa ngày hạn');
+      syncGitHub(true, true);
+    }
+
+    function renderDateModal() {
+      if (!dpState) return;
+      const { noteText, viewYear, viewMonth, selectedDate, selectedTime } = dpState;
+      const todayStr = getLocalDateStr();
+
+      const firstDay = new Date(viewYear, viewMonth, 1);
+      const startOffset = (firstDay.getDay() + 6) % 7;
+      const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+      const prevMonthDays = new Date(viewYear, viewMonth, 0).getDate();
+      const totalCells = Math.ceil((startOffset + daysInMonth) / 7) * 7;
+
+      const presets = [
+        { label: 'Hôm nay', date: addDaysStr(0) },
+        { label: 'Ngày mai', date: addDaysStr(1) },
+        { label: 'Ngày mốt', date: addDaysStr(2) },
+        { label: '+7 ngày', date: addDaysStr(7) }
+      ];
+      const timePresets = ['06:00', '08:00', '14:00', '16:00', ''];
+
+      dpBackdrop.innerHTML = '';
+      const modal = document.createElement('div');
+      modal.className = 'nv-dp-modal';
+
+      const hdr = document.createElement('div');
+      hdr.className = 'nv-dp-header';
+      hdr.innerHTML = `<span>📅 Chọn ngày & giờ hạn</span>`;
+      const xBtn = document.createElement('button');
+      xBtn.type = 'button';
+      xBtn.className = 'nv-dp-close';
+      xBtn.textContent = '✕';
+      xBtn.addEventListener('click', closeDateModal);
+      hdr.appendChild(xBtn);
+      modal.appendChild(hdr);
+
+      const body = document.createElement('div');
+      body.className = 'nv-dp-body';
+
+      if (noteText) {
+        const pv = document.createElement('div');
+        pv.className = 'nv-dp-preview';
+        pv.textContent = noteText;
+        body.appendChild(pv);
+      }
+
+      const presetRow = document.createElement('div');
+      presetRow.className = 'nv-dp-presets';
+      for (const p of presets) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `nv-dp-chip ${selectedDate === p.date ? 'active' : ''}`;
+        b.textContent = p.label;
+        b.addEventListener('click', () => {
+          const [y, m] = p.date.split('-').map(Number);
+          dpState.selectedDate = p.date;
+          dpState.viewYear = y;
+          dpState.viewMonth = m - 1;
+          renderDateModal();
+        });
+        presetRow.appendChild(b);
+      }
+      body.appendChild(presetRow);
+
+      const nav = document.createElement('div');
+      nav.className = 'nv-dp-nav';
+      const prevBtn = document.createElement('button');
+      prevBtn.type = 'button';
+      prevBtn.className = 'nv-dp-nav-btn';
+      prevBtn.textContent = '‹';
+      prevBtn.addEventListener('click', () => {
+        if (dpState.viewMonth === 0) { dpState.viewMonth = 11; dpState.viewYear -= 1; }
+        else dpState.viewMonth -= 1;
+        renderDateModal();
+      });
+      const mLabel = document.createElement('div');
+      mLabel.className = 'nv-dp-month';
+      mLabel.textContent = `Tháng ${String(viewMonth + 1).padStart(2, '0')} / ${viewYear}`;
+      const nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.className = 'nv-dp-nav-btn';
+      nextBtn.textContent = '›';
+      nextBtn.addEventListener('click', () => {
+        if (dpState.viewMonth === 11) { dpState.viewMonth = 0; dpState.viewYear += 1; }
+        else dpState.viewMonth += 1;
+        renderDateModal();
+      });
+      nav.appendChild(prevBtn);
+      nav.appendChild(mLabel);
+      nav.appendChild(nextBtn);
+      body.appendChild(nav);
+
+      const wds = document.createElement('div');
+      wds.className = 'nv-dp-weekdays';
+      wds.innerHTML = '<span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span>';
+      body.appendChild(wds);
+
+      const grid = document.createElement('div');
+      grid.className = 'nv-dp-grid';
+      for (let idx = 0; idx < totalCells; idx++) {
+        let y = viewYear, m = viewMonth, dayNum, isOther = false;
+        if (idx < startOffset) {
+          isOther = true;
+          dayNum = prevMonthDays - startOffset + idx + 1;
+          if (m === 0) { m = 11; y -= 1; } else m -= 1;
+        } else if (idx >= startOffset + daysInMonth) {
+          isOther = true;
+          dayNum = idx - (startOffset + daysInMonth) + 1;
+          if (m === 11) { m = 0; y += 1; } else m += 1;
+        } else {
+          dayNum = idx - startOffset + 1;
+        }
+        const dStr = `${y}-${String(m + 1).padStart(2, '0')}-${String(dayNum).padStart(2, '0')}`;
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        cell.className = 'nv-dp-day'
+          + (isOther ? ' other-month' : '')
+          + (dStr === todayStr ? ' today' : '')
+          + (dStr === selectedDate ? ' selected' : '');
+        cell.textContent = String(dayNum);
+        cell.addEventListener('click', () => {
+          dpState.selectedDate = dStr;
+          dpState.viewYear = y;
+          dpState.viewMonth = m;
+          renderDateModal();
+        });
+        grid.appendChild(cell);
+      }
+      body.appendChild(grid);
+
+      const tBox = document.createElement('div');
+      tBox.className = 'nv-dp-time-box';
+      const tRow = document.createElement('div');
+      tRow.className = 'nv-dp-time-row';
+      const tLab = document.createElement('label');
+      tLab.textContent = '🕒 Giờ (tùy chọn):';
+      const tInp = document.createElement('input');
+      tInp.type = 'time';
+      tInp.value = selectedTime || '';
+      tInp.addEventListener('change', (e) => {
+        dpState.selectedTime = e.target.value || '';
+        renderDateModal();
+      });
+      tRow.appendChild(tLab);
+      tRow.appendChild(tInp);
+      tBox.appendChild(tRow);
+
+      const tChips = document.createElement('div');
+      tChips.className = 'nv-dp-time-chips';
+      for (const tp of timePresets) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `nv-dp-chip ${(selectedTime || '') === tp && tp !== '' ? 'active' : ''}`;
+        b.textContent = tp || 'Bỏ giờ';
+        b.addEventListener('click', () => {
+          dpState.selectedTime = tp;
+          renderDateModal();
+        });
+        tChips.appendChild(b);
+      }
+      tBox.appendChild(tChips);
+      body.appendChild(tBox);
+      modal.appendChild(body);
+
+      const foot = document.createElement('div');
+      foot.className = 'nv-dp-footer';
+      const clearBtn = document.createElement('button');
+      clearBtn.type = 'button';
+      clearBtn.className = 'nv-btn-del';
+      clearBtn.textContent = 'Xóa ngày';
+      clearBtn.addEventListener('click', () => {
+        dpState.selectedDate = null;
+        dpState.selectedTime = '';
+        commitDateModal();
+      });
+
+      const rightWrap = document.createElement('div');
+      rightWrap.className = 'nv-dp-footer-right';
+      const cancelBtn = document.createElement('button');
+      cancelBtn.type = 'button';
+      cancelBtn.className = 'btn-mini';
+      cancelBtn.textContent = 'Hủy';
+      cancelBtn.addEventListener('click', closeDateModal);
+
+      const saveBtn = document.createElement('button');
+      saveBtn.type = 'button';
+      saveBtn.className = 'btn-mini';
+      saveBtn.style.background = 'var(--river-deep)';
+      saveBtn.style.color = '#FFFDF9';
+      saveBtn.style.borderColor = 'var(--river-deep)';
+      saveBtn.textContent = selectedDate
+        ? `✓ Lưu (${formatShortDate(selectedDate)}${selectedTime ? ' ' + selectedTime : ''})`
+        : '✓ Lưu';
+      saveBtn.addEventListener('click', commitDateModal);
+
+      rightWrap.appendChild(cancelBtn);
+      rightWrap.appendChild(saveBtn);
+      foot.appendChild(clearBtn);
+      foot.appendChild(rightWrap);
+      modal.appendChild(foot);
+
+      dpBackdrop.appendChild(modal);
+      dpBackdrop.classList.add('open');
+    }
+
+    function openDateModal(note) {
+      const baseDate = normalizeDateStr(note.dueDate) || getLocalDateStr();
+      const [y, m] = baseDate.split('-').map(Number);
+      dpState = {
+        noteId: note.id,
+        noteText: (note.patient ? `[${note.patient}] ` : '') + note.text,
+        viewYear: y,
+        viewMonth: m - 1,
+        selectedDate: baseDate,
+        selectedTime: normalizeTimeStr(note.dueTime) || ''
+      };
+      renderDateModal();
+    }
+
+    dpBackdrop.addEventListener('click', (e) => {
+      if (e.target === dpBackdrop) closeDateModal();
+    });
 
     function setStatus(state, text) {
       statusPill.dataset.state = state;
@@ -1006,6 +1338,7 @@ ${JSON.stringify(payload, null, 2)}`;
           </div>
           <div class="nv-item-btns">
             ${!note.completed ? `<button type="button" class="btn-mini nv-cat-toggle">${note.category === 'study' ? '📋 Việc' : '📚 Học'}</button>` : ''}
+            ${!note.completed && note.category !== 'study' ? `<button type="button" class="btn-mini nv-date-btn">📅 Ngày</button>` : ''}
             ${!note.completed ? `<button type="button" class="btn-mini nv-ai-one">✨ AI</button>` : ''}
             <button type="button" class="btn-mini nv-edit-btn">Sửa</button>
             <button type="button" class="nv-btn-del nv-del-btn">Xóa</button>
@@ -1036,6 +1369,11 @@ ${JSON.stringify(payload, null, 2)}`;
           renderList();
           syncGitHub(true, true);
         });
+      }
+
+      const dateBtn = item.querySelector('.nv-date-btn');
+      if (dateBtn) {
+        dateBtn.addEventListener('click', () => openDateModal(note));
       }
 
       const aiOneBtn = item.querySelector('.nv-ai-one');
