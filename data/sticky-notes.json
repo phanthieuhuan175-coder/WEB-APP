@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796346536762,
+  "updatedAt": 1796347326623,
   "notes": [
+    {
+      "id": "sn_1796347324837_kw4dd",
+      "text": "phát thuốc cn  là thuốc CN + cấp về từ ngày 7 tới 13",
+      "patient": "HOÀNG NGUYÊN NHÃ ĐIỂN (VS2610717348)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796347324837,
+      "updatedAt": 1796347324837,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796346531902_ih04h",
       "text": "Diệp bích TK 14/12/2026",
