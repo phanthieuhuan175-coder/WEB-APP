@@ -16,7 +16,8 @@ const STORAGE_TOKEN_KEY = 'PWA_GITHUB_PAT_V1';
 const STORAGE_GEMINI_KEY = 'PWA_GEMINI_API_KEY_V1';
 const STORAGE_GEMINI_MODEL = 'PWA_GEMINI_MODEL_V1';
 const STORAGE_GEMINI_AUTO = 'PWA_GEMINI_AUTO_V1';
-const DEFAULT_GEMINI_MODEL = 'gemini-2.5-flash';
+const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
+const DEPRECATED_GEMINI_MODELS = new Set(['gemini-2.5-flash', 'gemini-2.0-flash']);
 const DELETED_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 const AI_BATCH_SIZE = 8;
 
@@ -378,11 +379,26 @@ export default {
     function setGeminiKey(val) {
       try { localStorage.setItem(STORAGE_GEMINI_KEY, (val || '').trim()); } catch (_) {}
     }
+    function normalizeModelName(val) {
+      return String(val || '').trim().replace(/^models\//i, '');
+    }
     function getGeminiModel() {
-      try { return (localStorage.getItem(STORAGE_GEMINI_MODEL) || '').trim() || DEFAULT_GEMINI_MODEL; } catch (_) { return DEFAULT_GEMINI_MODEL; }
+      try {
+        const saved = normalizeModelName(localStorage.getItem(STORAGE_GEMINI_MODEL));
+        if (!saved || DEPRECATED_GEMINI_MODELS.has(saved)) {
+          localStorage.setItem(STORAGE_GEMINI_MODEL, DEFAULT_GEMINI_MODEL);
+          return DEFAULT_GEMINI_MODEL;
+        }
+        return saved;
+      } catch (_) {
+        return DEFAULT_GEMINI_MODEL;
+      }
     }
     function setGeminiModel(val) {
-      try { localStorage.setItem(STORAGE_GEMINI_MODEL, (val || '').trim() || DEFAULT_GEMINI_MODEL); } catch (_) {}
+      try {
+        const clean = normalizeModelName(val) || DEFAULT_GEMINI_MODEL;
+        localStorage.setItem(STORAGE_GEMINI_MODEL, clean);
+      } catch (_) {}
     }
     function isAutoAi() {
       try {
@@ -421,12 +437,13 @@ export default {
               <input id="nv-gemini-input" type="password" placeholder="Dán mã AIzaSy... vào đây" autocomplete="off" />
             </div>
             <div class="field">
-              <label for="nv-gemini-model">Model Gemini</label>
-              <select id="nv-gemini-model">
-                <option value="gemini-2.5-flash">gemini-2.5-flash (Khuyên dùng)</option>
-                <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (Siêu nhẹ & rẻ)</option>
-                <option value="gemini-2.0-flash">gemini-2.0-flash</option>
-              </select>
+              <label for="nv-gemini-model">Model Gemini (chọn hoặc tự gõ tên model)</label>
+              <input id="nv-gemini-model" type="text" list="nv-gemini-model-list" placeholder="gemini-3.5-flash-lite" autocomplete="off" />
+              <datalist id="nv-gemini-model-list">
+                <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Mặc định - Khuyên dùng)</option>
+                <option value="gemini-3.5-flash">gemini-3.5-flash</option>
+                <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (Tài khoản cũ)</option>
+              </datalist>
             </div>
             <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--text-main);">
               <input id="nv-gemini-auto" type="checkbox" style="width:18px;height:18px;" />
