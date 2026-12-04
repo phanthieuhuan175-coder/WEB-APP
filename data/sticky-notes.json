@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796374707161,
+  "updatedAt": 1796374776931,
   "notes": [
+    {
+      "id": "sn_1796374774915_z4j8z",
+      "text": "Imatinib 360mg/m2 da",
+      "rawText": "Imatinib 360mg/m2 da",
+      "patient": "NGUYỄN THANH TÙNG (VS2610973810)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "study",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796374774915,
+      "updatedAt": 1796374776341,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796374700514_hud7t",
       "text": "Như Ý: Xét nghiệm",
