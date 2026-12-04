@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796372543910,
+  "updatedAt": 1796372553635,
   "notes": [
     {
       "id": "sn_1796366847240_gvjuc",
@@ -400,13 +400,13 @@
       "patient": "",
       "level": "yellow",
       "intervalMs": 180000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796201579956,
-      "updatedAt": 1796259408052,
+      "updatedAt": 1796372546321,
       "completed": false,
       "pinned": false
     },
