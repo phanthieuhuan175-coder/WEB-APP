@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796356757786,
+  "updatedAt": 1796357533972,
   "notes": [
+    {
+      "id": "sn_1796357532198_hhduu",
+      "text": "Thứ 2 xét nghiệm lại Trọng nhân, như ý thứ 3 xn",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796357532198,
+      "updatedAt": 1796357532198,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796356688983_s1nfi",
       "text": "Thục trinh bàn giao cuối tuần...",
