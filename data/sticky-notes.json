@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796353696225,
+  "updatedAt": 1796354499474,
   "notes": [
     {
       "id": "sn_1796347324837_kw4dd",
@@ -31,9 +31,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796345405731,
-      "updatedAt": 1796345405731,
+      "updatedAt": 1796354497313,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796345218679_s0mr6",
@@ -42,9 +42,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796345218679,
-      "updatedAt": 1796345218679,
+      "updatedAt": 1796354497975,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796345060305_es10i",
@@ -53,9 +53,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796345060305,
-      "updatedAt": 1796345060305,
+      "updatedAt": 1796354495883,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796344549568_yx5cd",
@@ -64,9 +64,9 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796344549568,
-      "updatedAt": 1796344549568,
+      "updatedAt": 1796354496526,
       "completed": false,
-      "pinned": true
+      "pinned": false
     },
     {
       "id": "sn_1796294826404_gntq6",
