@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796366507789,
+  "updatedAt": 1796366857014,
   "notes": [
+    {
+      "id": "sn_1796366847240_gvjuc",
+      "text": "THỤC TRINH T3 XẾT NGHIỆM",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796366847240,
+      "updatedAt": 1796366847240,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796366364893_h5ggd",
       "text": "tìm lại tờ ký giữa hội chữ thập đỏ và BV, dể hội chư  thập đỏ chuyển tiền vào bệnh viện",
