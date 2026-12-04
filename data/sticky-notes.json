@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796372577731,
+  "updatedAt": 1796372582465,
   "notes": [
     {
       "id": "sn_1796366847240_gvjuc",
@@ -457,8 +457,8 @@
       "aiParsed": false,
       "groupId": null,
       "createdAt": 1796178707008,
-      "updatedAt": 1796179526128,
-      "completed": false,
+      "updatedAt": 1796372582246,
+      "completed": true,
       "pinned": false
     },
     {
@@ -468,13 +468,13 @@
       "patient": "NGUYỄN NGỌC MINH MINH (VS2610955308)",
       "level": "blue",
       "intervalMs": 10800000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796173593442,
-      "updatedAt": 1796173594661,
+      "updatedAt": 1796372579833,
       "completed": false,
       "pinned": false
     },
