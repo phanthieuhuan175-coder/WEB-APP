@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796354499474,
+  "updatedAt": 1796354526377,
   "notes": [
+    {
+      "id": "sn_1796354524809_v6u7r",
+      "text": "Sửa bệnh án",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796354524809,
+      "updatedAt": 1796354524809,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796347324837_kw4dd",
       "text": "phát thuốc cn  là thuốc CN + cấp về từ ngày 7 tới 13",
