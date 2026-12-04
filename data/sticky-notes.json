@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": 1796366960000,
+  "updatedAt": 1796367971004,
   "notes": [
     {
       "id": "sn_1796366847240_gvjuc",
@@ -42,8 +42,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796356688983,
-      "updatedAt": 1796356756210,
-      "completed": false,
+      "updatedAt": 1796367904636,
+      "completed": true,
       "pinned": false
     },
     {
@@ -53,19 +53,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796354695642,
-      "updatedAt": 1796354702639,
-      "completed": false,
-      "pinned": false
-    },
-    {
-      "id": "sn_1796354524809_v6u7r",
-      "text": "Sửa bệnh án",
-      "patient": "",
-      "level": "blue",
-      "intervalMs": 10800000,
-      "createdAt": 1796354524809,
-      "updatedAt": 1796354528528,
-      "completed": false,
+      "updatedAt": 1796367906705,
+      "completed": true,
       "pinned": false
     },
     {
@@ -75,8 +64,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796347324837,
-      "updatedAt": 1796347338747,
-      "completed": false,
+      "updatedAt": 1796367909151,
+      "completed": true,
       "pinned": false
     },
     {
@@ -97,8 +86,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796345405731,
-      "updatedAt": 1796354497313,
-      "completed": false,
+      "updatedAt": 1796367873169,
+      "completed": true,
       "pinned": false
     },
     {
@@ -108,8 +97,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796345218679,
-      "updatedAt": 1796354497975,
-      "completed": false,
+      "updatedAt": 1796367878370,
+      "completed": true,
       "pinned": false
     },
     {
@@ -119,8 +108,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796345060305,
-      "updatedAt": 1796354495883,
-      "completed": false,
+      "updatedAt": 1796367875523,
+      "completed": true,
       "pinned": false
     },
     {
@@ -262,8 +251,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796205782682,
-      "updatedAt": 1796205858690,
-      "completed": false,
+      "updatedAt": 1796367939814,
+      "completed": true,
       "pinned": false
     },
     {
@@ -372,8 +361,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1796086866285,
-      "updatedAt": 1796087753070,
-      "completed": false,
+      "updatedAt": 1796367952258,
+      "completed": true,
       "pinned": false
     },
     {
@@ -471,8 +460,8 @@
       "level": "blue",
       "intervalMs": 10800000,
       "createdAt": 1794966461565,
-      "updatedAt": 1794966461565,
-      "completed": false,
+      "updatedAt": 1796367919027,
+      "completed": true,
       "pinned": false
     },
     {
@@ -522,6 +511,7 @@
   ],
   "deletedIds": {
     "sn_1793865278075_4ldn8": 1795862933283,
-    "sn_1795661408454_vy1n2": 1796119152176
+    "sn_1795661408454_vy1n2": 1796119152176,
+    "sn_1796354524809_v6u7r": 1796367867061
   }
 }
