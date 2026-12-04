@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796354529942,
+  "updatedAt": 1796354697165,
   "notes": [
+    {
+      "id": "sn_1796354695642_npbcv",
+      "text": "Phạm Thanh Hưng Irinitecan+temozolomide",
+      "patient": "MA KHÁNH QUỲNH NHƯ (VS2610884185)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796354695642,
+      "updatedAt": 1796354695642,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796354524809_v6u7r",
       "text": "Sửa bệnh án",
