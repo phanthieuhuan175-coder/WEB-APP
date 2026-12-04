@@ -1,11 +1,11 @@
 {
   "version": 3,
-  "updatedAt": 1796372589313,
+  "updatedAt": 1796372753295,
   "notes": [
     {
       "id": "sn_1796366847240_gvjuc",
-      "text": "THỤC TRINH T3 XẾT NGHIỆM",
-      "rawText": "",
+      "text": "THỤC TRINH T3 tuàn sau XẾT NGHIỆM",
+      "rawText": "THỤC TRINH T3 tuàn sau XẾT NGHIỆM",
       "patient": "",
       "level": "blue",
       "intervalMs": 10800000,
@@ -15,7 +15,7 @@
       "aiParsed": false,
       "groupId": null,
       "createdAt": 1796366847240,
-      "updatedAt": 1796366871868,
+      "updatedAt": 1796372752171,
       "completed": false,
       "pinned": false
     },
