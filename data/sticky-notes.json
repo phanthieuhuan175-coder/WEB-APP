@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796372582465,
+  "updatedAt": 1796372589313,
   "notes": [
     {
       "id": "sn_1796366847240_gvjuc",
@@ -315,13 +315,13 @@
       "patient": "VÕ NHƯ HOÀNG PHÁT (VS2610968960)",
       "level": "blue",
       "intervalMs": 10800000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796270602805,
-      "updatedAt": 1796270605593,
+      "updatedAt": 1796372585920,
       "completed": false,
       "pinned": false
     },
