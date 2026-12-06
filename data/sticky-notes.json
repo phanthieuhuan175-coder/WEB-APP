@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796378542185,
+  "updatedAt": 1796534612963,
   "notes": [
+    {
+      "id": "sn_1796534611890_4zmak",
+      "text": "Mai xin cô Hoa nghỉ 30 31",
+      "rawText": "Mai xin cô Hoa nghỉ 30 31",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796534611890,
+      "updatedAt": 1796534611890,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796366364893_h5ggd",
       "text": "Tìm lại tờ ký giữa hội chữ thập đỏ và BV, để hội chữ thập đỏ chuyển tiền vào bệnh viện",
