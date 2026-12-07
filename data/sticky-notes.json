@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796603394188,
+  "updatedAt": 1796603397295,
   "notes": [
     {
       "id": "sn_1796603393307_6e9sp",
@@ -12,10 +12,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796603393307,
-      "updatedAt": 1796603393307,
+      "updatedAt": 1796603394769,
       "completed": false,
       "pinned": false
     },
