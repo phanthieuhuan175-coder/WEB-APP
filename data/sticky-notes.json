@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796551367988,
+  "updatedAt": 1796603384535,
   "notes": [
+    {
+      "id": "sn_1796602810231_xqqgw",
+      "text": "Phát ra viện tái khám 14",
+      "rawText": "Phát ra viện tái khám 14",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796602810231,
+      "updatedAt": 1796602810231,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796534611890_4zmak",
       "text": "Mai xin cô Hoa nghỉ ngày 30 và 31",
