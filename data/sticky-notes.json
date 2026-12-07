@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796613653540,
+  "updatedAt": 1796613682821,
   "notes": [
+    {
+      "id": "sn_1796613682009_5sbwx",
+      "text": "Nay bàn giao Quang Thiện làm ctm cd34 sáng mai",
+      "rawText": "Nay bàn giao Quang Thiện làm ctm cd34 sáng mai",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796613682009,
+      "updatedAt": 1796613682009,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796609328767_oavpd",
       "text": "Dán xét nghiệm bảo hân",
