@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796603397295,
+  "updatedAt": 1796604997080,
   "notes": [
+    {
+      "id": "sn_1796604995855_lr54y",
+      "text": "21/12 anh Công đi Ấn",
+      "rawText": "21/12 anh Công đi Ấn",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796604995855,
+      "updatedAt": 1796604995855,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796603393307_6e9sp",
       "text": "Quang Thiện hoãn thu",
