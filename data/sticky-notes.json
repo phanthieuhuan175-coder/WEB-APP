@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1796613682821,
+  "updatedAt": 1796613686007,
   "notes": [
     {
       "id": "sn_1796613682009_5sbwx",
-      "text": "Nay bàn giao Quang Thiện làm ctm cd34 sáng mai",
+      "text": "Bàn giao Quang Thiện làm Xét nghiệm công thức máu CD34 sáng mai",
       "rawText": "Nay bàn giao Quang Thiện làm ctm cd34 sáng mai",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-08",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796613682009,
-      "updatedAt": 1796613682009,
+      "updatedAt": 1796613683461,
       "completed": false,
       "pinned": false
     },
