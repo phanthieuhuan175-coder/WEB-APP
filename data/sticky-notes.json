@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "updatedAt": 1796609329848,
+  "updatedAt": 1796609332724,
   "notes": [
     {
       "id": "sn_1796609328767_oavpd",
-      "text": "Dán xn bảo hân",
+      "text": "Dán xét nghiệm bảo hân",
       "rawText": "Dán xn bảo hân",
       "patient": "",
       "level": "blue",
@@ -12,10 +12,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796609328767,
-      "updatedAt": 1796609328767,
+      "updatedAt": 1796609329923,
       "completed": false,
       "pinned": false
     },
