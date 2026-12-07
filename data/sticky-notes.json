@@ -1,11 +1,11 @@
 {
   "version": 3,
-  "updatedAt": 1796605000511,
+  "updatedAt": 1796605095803,
   "notes": [
     {
       "id": "sn_1796604995855_lr54y",
-      "text": "21/12 anh Công đi Ấn",
-      "rawText": "21/12 anh Công đi Ấn",
+      "text": "21/12 (T2) anh Công đi Ấn",
+      "rawText": "21/12 (T2) anh Công đi Ấn",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
@@ -15,7 +15,7 @@
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796604995855,
-      "updatedAt": 1796604997705,
+      "updatedAt": 1796605094954,
       "completed": false,
       "pinned": false
     },
