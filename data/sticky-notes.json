@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796636192195,
+  "updatedAt": 1796636196512,
   "notes": [
     {
       "id": "sn_1796618386780_rwlw0",
@@ -1171,8 +1171,8 @@
       "aiParsed": true,
       "groupId": "sn_1796629799867_ps5os",
       "createdAt": 1796629799867,
-      "updatedAt": 1796629801069,
-      "completed": false,
+      "updatedAt": 1796636194931,
+      "completed": true,
       "pinned": false
     },
     {
