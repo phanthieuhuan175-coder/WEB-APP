@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796605095803,
+  "updatedAt": 1796606804516,
   "notes": [
+    {
+      "id": "sn_1796606750379_kp8i0",
+      "text": "Nay Ken làm biên bản kháng sinh kháng nấm",
+      "rawText": "Nay ken làm bbks kháng nấm",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-07",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796606750379,
+      "updatedAt": 1796606751908,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796604995855_lr54y",
       "text": "21/12 (T2) anh Công đi Ấn",
