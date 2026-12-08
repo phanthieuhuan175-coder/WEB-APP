@@ -1,7 +1,18 @@
 {
   "version": 2,
-  "updatedAt": 1796722746585,
+  "updatedAt": 1796722771369,
   "notes": [
+    {
+      "id": "sn_1796722769747_v2ja5",
+      "text": "Phan đăng hoàng đức thiếu máu huyết tán theo dõi coombs ery",
+      "patient": "ĐẶNG ĐÌNH MINH NHẬT (VS2610980809)",
+      "level": "blue",
+      "intervalMs": 10800000,
+      "createdAt": 1796722769747,
+      "updatedAt": 1796722769747,
+      "completed": false,
+      "pinned": true
+    },
     {
       "id": "sn_1796716599492_08j1b",
       "text": "Lê Thị Trúc Mỹ nhận đồ/thuốc",
