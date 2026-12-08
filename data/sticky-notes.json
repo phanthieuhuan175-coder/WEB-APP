@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796692507962,
+  "updatedAt": 1796692511480,
   "notes": [
     {
       "id": "sn_1796692506960_4qm0l",
@@ -10,12 +10,12 @@
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-09",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796692506960,
-      "updatedAt": 1796692506960,
+      "updatedAt": 1796692508839,
       "completed": false,
       "pinned": false
     },
