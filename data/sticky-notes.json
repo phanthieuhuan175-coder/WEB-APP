@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796722185542,
+  "updatedAt": 1796722190197,
   "notes": [
     {
       "id": "sn_1796692768750_ahaee",
@@ -219,8 +219,8 @@
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796609328767,
-      "updatedAt": 1796609329923,
-      "completed": false,
+      "updatedAt": 1796722189041,
+      "completed": true,
       "pinned": false
     },
     {
@@ -270,8 +270,8 @@
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796603393307,
-      "updatedAt": 1796603394769,
-      "completed": false,
+      "updatedAt": 1796722189626,
+      "completed": true,
       "pinned": false
     },
     {
