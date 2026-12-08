@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1796692915350,
+  "updatedAt": 1796692918771,
   "notes": [
     {
       "id": "sn_1796692768750_ahaee",
-      "text": "Đặng đình minh nhật hôm nay vào vòng 3 sr medulloblastoma",
+      "text": "Đặng Đình Minh Nhật hôm nay vào vòng 3 xạ trị medulloblastoma",
       "rawText": "Đặng đình minh nhật hôm nay vào vòng 3 sr medulloblastoma",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-08",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796692768750,
-      "updatedAt": 1796692912940,
+      "updatedAt": 1796692916886,
       "completed": false,
       "pinned": false
     },
