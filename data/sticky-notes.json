@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796692760192,
+  "updatedAt": 1796692769788,
   "notes": [
+    {
+      "id": "sn_1796692768750_ahaee",
+      "text": "Đặng đình minh nhật nay vào vòng 3",
+      "rawText": "Đặng đình minh nhật nay vào vòng 3",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796692768750,
+      "updatedAt": 1796692768750,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796692671181_pjr9p",
       "text": "Thanh Tuyền truyền tia xạ bộ lọc",
