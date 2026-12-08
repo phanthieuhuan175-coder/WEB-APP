@@ -1,11 +1,11 @@
 {
   "version": 3,
-  "updatedAt": 1796692892093,
+  "updatedAt": 1796692915350,
   "notes": [
     {
       "id": "sn_1796692768750_ahaee",
-      "text": "Đặng đình minh nhật nay vào vòng 3",
-      "rawText": "Đặng đình minh nhật nay vào vòng 3",
+      "text": "Đặng đình minh nhật hôm nay vào vòng 3 sr medulloblastoma",
+      "rawText": "Đặng đình minh nhật hôm nay vào vòng 3 sr medulloblastoma",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
@@ -15,7 +15,7 @@
       "aiParsed": false,
       "groupId": null,
       "createdAt": 1796692768750,
-      "updatedAt": 1796692768750,
+      "updatedAt": 1796692912940,
       "completed": false,
       "pinned": false
     },
