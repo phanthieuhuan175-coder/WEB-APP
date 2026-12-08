@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796692493016,
+  "updatedAt": 1796692507962,
   "notes": [
+    {
+      "id": "sn_1796692506960_4qm0l",
+      "text": "Kim ngân mai thêm mũi vin",
+      "rawText": "Kim ngân mai thêm mũi vin",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796692506960,
+      "updatedAt": 1796692506960,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796634411196_znwbt",
       "text": "làm bệnh án: Thanh Tuyền",
