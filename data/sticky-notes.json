@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796722180582,
+  "updatedAt": 1796722185542,
   "notes": [
     {
       "id": "sn_1796692768750_ahaee",
@@ -1324,8 +1324,8 @@
       "aiParsed": false,
       "groupId": null,
       "createdAt": 1796616557589,
-      "updatedAt": 1796616557589,
-      "completed": false,
+      "updatedAt": 1796722183912,
+      "completed": true,
       "pinned": false
     },
     {
