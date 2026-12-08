@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1796692672490,
+  "updatedAt": 1796692676272,
   "notes": [
     {
       "id": "sn_1796692671181_pjr9p",
-      "text": "Thanh tuyền truyền tia xạ bộ lọc",
+      "text": "Thanh Tuyền truyền tia xạ bộ lọc",
       "rawText": "Thanh tuyền truyền tia xạ bộ lọc",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
-      "category": "study",
+      "category": "task",
       "dueDate": null,
       "dueTime": null,
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796692671181,
-      "updatedAt": 1796692671181,
+      "updatedAt": 1796692673020,
       "completed": false,
       "pinned": false
     },
