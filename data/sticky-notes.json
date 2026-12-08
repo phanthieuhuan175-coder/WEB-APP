@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796715538960,
+  "updatedAt": 1796716623185,
   "notes": [
+    {
+      "id": "sn_1796716599492_08j1b",
+      "text": "Lê Thị Trúc Mỹ nhận đồ/thuốc",
+      "rawText": "LÊ THỊ TRÚC MỸ là người Nhận",
+      "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796716599492,
+      "updatedAt": 1796716600885,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796636297988_dg8ju",
       "text": "Tuấn Vỹ: Truyền máu",
