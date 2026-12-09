@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796804640447,
+  "updatedAt": 1796804691892,
   "notes": [
+    {
+      "id": "sn_1796804648082_fc8k6",
+      "text": "Xử lý bệnh ra viện",
+      "rawText": "xử bệnh ra viện",
+      "patient": "CHÂU QUANG KHẢI (VS2610983373)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-09",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796804648082,
+      "updatedAt": 1796804687864,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796804638517_yehxo",
       "text": "nhập thuốc buổi chiều",
@@ -21,7 +38,7 @@
     },
     {
       "id": "sn_1796804633308_uhv41",
-      "text": "kháng sinh xn hoài an",
+      "text": "Hoài An: Xét nghiệm kháng sinh",
       "rawText": "kháng sinh xn hoài an",
       "patient": "CHÂU QUANG KHẢI (VS2610983373)",
       "level": "blue",
@@ -29,10 +46,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796804633308,
-      "updatedAt": 1796804633308,
+      "updatedAt": 1796804641486,
       "completed": false,
       "pinned": false
     },
