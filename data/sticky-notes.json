@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796777618091,
+  "updatedAt": 1796777657330,
   "notes": [
+    {
+      "id": "sn_1796777630457_3vil9",
+      "text": "Hoàng Anh Minh vào viện",
+      "rawText": "Hoàng Anh Minh 21/12 vào viện",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-21",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796777630457,
+      "updatedAt": 1796777633179,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796716599492_08j1b",
       "text": "Lê Thị Trúc Mỹ nhận đồ/thuốc",
