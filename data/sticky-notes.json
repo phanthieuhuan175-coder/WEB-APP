@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796809121090,
+  "updatedAt": 1796809133993,
   "notes": [
     {
       "id": "sn_1796801586371_cjv0r",
@@ -1545,8 +1545,8 @@
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796804648082,
-      "updatedAt": 1796804687864,
-      "completed": false,
+      "updatedAt": 1796809133031,
+      "completed": true,
       "pinned": false
     },
     {
