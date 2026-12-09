@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796800250908,
+  "updatedAt": 1796801587530,
   "notes": [
+    {
+      "id": "sn_1796801586371_cjv0r",
+      "text": "Mai Quang Lộc siêu âm màng phổi+xquang phổi",
+      "rawText": "Mai Quang Lộc siêu âm màng phổi+xquang phổi",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796801586371,
+      "updatedAt": 1796801586371,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796775677953_7eyi6",
       "text": "Gia thành vitamin",
