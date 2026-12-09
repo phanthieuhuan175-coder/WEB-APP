@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796809220073,
+  "updatedAt": 1796809224043,
   "notes": [
     {
       "id": "sn_1796801586371_cjv0r",
@@ -1562,8 +1562,8 @@
       "aiParsed": false,
       "groupId": null,
       "createdAt": 1796804638517,
-      "updatedAt": 1796804638517,
-      "completed": false,
+      "updatedAt": 1796809222329,
+      "completed": true,
       "pinned": false
     },
     {
@@ -1579,8 +1579,8 @@
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796804633308,
-      "updatedAt": 1796804641486,
-      "completed": false,
+      "updatedAt": 1796809220100,
+      "completed": true,
       "pinned": false
     },
     {
