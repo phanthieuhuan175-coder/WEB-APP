@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796809224043,
+  "updatedAt": 1796809226947,
   "notes": [
     {
       "id": "sn_1796801586371_cjv0r",
@@ -1607,13 +1607,13 @@
       "patient": "TRẦN TRÂM ANH (VS2610871307)",
       "level": "blue",
       "intervalMs": 10800000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796808245640,
-      "updatedAt": 1796808248495,
+      "updatedAt": 1796809224609,
       "completed": false,
       "pinned": false
     }
