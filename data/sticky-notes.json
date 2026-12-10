@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1796895586455,
+  "updatedAt": 1796895703441,
   "notes": [
+    {
+      "id": "sn_1796895696702_457uj",
+      "text": "Duy Khánh: Ra viện",
+      "rawText": "Mai Duy Khánh, Nguyên khá ra viện",
+      "patient": "NGUYỄN NGỌC TRÂM ANH (VS2610962965)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-11",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1796895696702_457uj",
+      "createdAt": 1796895696702,
+      "updatedAt": 1796895699095,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1796895699095_1_fi6v",
+      "text": "Nguyên Khá: Ra viện",
+      "rawText": "Mai Duy Khánh, Nguyên khá ra viện",
+      "patient": "NGUYỄN NGỌC TRÂM ANH (VS2610962965)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-11",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1796895696702_457uj",
+      "createdAt": 1796895696702,
+      "updatedAt": 1796895699096,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796872374876_12vvu",
       "text": "Keng Colistin",
