@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796878622376,
+  "updatedAt": 1796878650315,
   "notes": [
+    {
+      "id": "sn_1796878649234_3fx7s",
+      "text": "Acuclovir 80mg chia 4 lânf x 5 ngày",
+      "rawText": "Acuclovir 80mg chia 4 lânf x 5 ngày",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796878649234,
+      "updatedAt": 1796878649234,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796801586371_cjv0r",
       "text": "Mai Quang Lộc siêu âm màng phổi+xquang phổi",
