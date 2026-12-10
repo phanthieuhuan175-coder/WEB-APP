@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796886165130,
+  "updatedAt": 1796887817488,
   "notes": [
+    {
+      "id": "sn_1796887815297_blx5h",
+      "text": "Nguyễn Bảo Châu mai bàn giao để t7 xét nghiệm, từ hôm nay cho cellcep 3 viên đến thứ 2 tuần sau",
+      "rawText": "Nguyễn Bảo Châu mai bàn giao để t7 xét nghiệm, từ hôm nay cho cellcep 3 viên đến thứ 2 tuần sau",
+      "patient": "TRẦN DƯƠNG BẢO NGỌC (VS2610986937)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796887815297,
+      "updatedAt": 1796887815297,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796808245640_zrw21",
       "text": "hidrasec trên 12t là ngày 3 lần, lần 2 gói",
