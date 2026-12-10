@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796867819996,
+  "updatedAt": 1796869123515,
   "notes": [
+    {
+      "id": "sn_1796869070192_7zjf2",
+      "text": "Thalassemia thì làm lại sắt thời điểm 14 ngày sau truyền thuốc",
+      "rawText": "Thalassemia thì làm lại sắt thời điểm 14 ngày sau truyền thuốc",
+      "patient": "TRẦN DƯƠNG BẢO NGỌC (VS2610986937)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "study",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796869070192,
+      "updatedAt": 1796869084261,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796804648082_fc8k6",
       "text": "Xử lý bệnh ra viện",
