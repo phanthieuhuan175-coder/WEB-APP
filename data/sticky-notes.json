@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796888370443,
+  "updatedAt": 1796888458208,
   "notes": [
+    {
+      "id": "sn_1796888455631_wven8",
+      "text": "Sáng mai có Gia Bảo vào làm tiền phẫu, lên lịch thứ 2 tuần sau làm hickman",
+      "rawText": "Sáng mai có Gia Bảo vào làm tiền phẫu, lên lịch thứ 2 tuần sau làm hickman",
+      "patient": "TRẦN DƯƠNG BẢO NGỌC (VS2610986937)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796888455631,
+      "updatedAt": 1796888455631,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796888367388_xcvpd",
       "text": "Duy Khánh mai ra viện",
