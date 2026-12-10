@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1796872391115,
+  "updatedAt": 1796872561123,
   "notes": [
     {
       "id": "sn_1796872374876_12vvu",
-      "text": "ken colistin",
+      "text": "Keng Colistin",
       "rawText": "ken colistin",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796872374876,
-      "updatedAt": 1796872374876,
+      "updatedAt": 1796872499518,
       "completed": false,
       "pinned": false
     },
