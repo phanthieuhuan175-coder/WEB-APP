@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1796878650315,
+  "updatedAt": 1796878653615,
   "notes": [
     {
       "id": "sn_1796878649234_3fx7s",
-      "text": "Acuclovir 80mg chia 4 lânf x 5 ngày",
+      "text": "Acyclovir 80mg chia 4 lần x 5 ngày",
       "rawText": "Acuclovir 80mg chia 4 lânf x 5 ngày",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
-      "category": "task",
+      "category": "study",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796878649234,
-      "updatedAt": 1796878649234,
+      "updatedAt": 1796878650543,
       "completed": false,
       "pinned": false
     },
