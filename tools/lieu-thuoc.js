@@ -3,57 +3,187 @@
 // Dễ dàng thêm hoặc sửa thuốc ngay trong mảng DRUGS_CONFIG bên dưới.
 // =========================================================================
 
-const DRUGS_CONFIG = [
-  {
-    name: 'Ceftazidime',
-    packaging: '2g/lọ',
-    doses: [
-      {
-        label: 'liều',
-        dosePerKg: 50,
-        unit: 'mg',
-        maxDose: 2000,
-        freqText: 'x 3 lần/ngày',
-        note: 'tiêm tĩnh mạch chậm cách nhau 8h'
-      }
-    ]
-  },
-  {
-    name: 'Amikacin',
-    packaging: '500mg/lọ',
-    doses: [
-      {
-        label: 'liều',
-        dosePerKg: 15,
-        unit: 'mg',
-        maxDose: 1500,
-        freqText: 'x 1 lần/ngày',
-        note: 'hòa NaCl 0.9% truyền 60p'
-      }
-    ]
-  },
-  {
-    name: 'Colistin',
-    packaging: '',
-    doses: [
-      {
-        label: 'liều bolus',
-        dosePerKg: 150000,
-        unit: 'UI',
-        maxDose: null,
-        freqText: 'x 1 lần duy nhất',
-        note: 'hòa NaCl 0.9% truyền 60p'
-      },
-      {
-        label: 'liều duy trì',
-        dosePerKg: 75000,
-        unit: 'UI',
-        maxDose: null,
-        freqText: 'x 2 lần/ngày',
-        note: 'hòa NaCl 0.9% truyền 60p cách 12h, có thể nâng lên 100.000 UI/kg'
-      }
-    ]
-  },
+    const DRUGS_CONFIG = [
+        {
+            name: 'Ceftazidime',
+            packaging: '2g/lọ',
+            doses: [
+                {
+                    label: 'liều',
+                    dosePerKg: 50,
+                    unit: 'mg',
+                    maxDose: 2000,
+                    freqText: 'x 3 lần/ngày',
+                    note: 'tiêm tĩnh mạch chậm cách nhau 8h'
+                }
+            ]
+        },
+        {
+            name: 'Amikaxin',
+            packaging: '500mg/lọ',
+            doses: [
+                {
+                    label: 'liều',
+                    dosePerKg: 15,
+                    unit: 'mg',
+                    maxDose: 1500,
+                    freqText: 'x 1 lần/ngày',
+                    note: 'hòa NaCl 0.9% truyền 60p'
+                }
+            ]
+        },
+        {
+            name: 'Aciclovir',
+            packaging: '200mg/viên - 800mg/viên',
+            doses: [
+                {
+                    label: 'liều',
+                    dosePerKg: 20,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 4 lần/ngày',
+                    note: 'uống ngày 4 lần, kéo dài 5 ngày (Trong trường hợp thủy đậu/zona)'
+                }
+            ]
+        },
+        {
+            name: 'Colistin',
+            doses: [
+                {
+                    label: 'liều bolus',
+                    dosePerKg: 150000,
+                    unit: 'UI',
+                    maxDose: null,
+                    freqText: 'x 1 lần duy nhất',
+                    note: 'hòa NaCl 0.9% truyền 60p'
+                },
+                {
+                    label: 'liều duy trì',
+                    dosePerKg: 75000,
+                    unit: 'UI',
+                    maxDose: null,
+                    freqText: 'x 2 lần/ngày',
+                    note: 'hòa NaCl 0.9% truyền 60p cách 12h có thể nâng lên 100.000 IU/kg THẬM CHÍ 150.000'
+                }
+            ]
+        },
+{
+            name: 'Caspofungin',
+            basis: 'm2', // Đánh dấu tính theo mét vuông da (bỏ trống sẽ mặc định tính theo kg)
+            packaging: '50mg/lọ',
+            doses: [
+                {
+                    label: 'liều bolus',
+                    dosePerM2: 70,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần duy nhất',
+                    note: 'hòa NaCl 0.9% (BẮT BUỘC) truyền 120 phút'
+                },
+                {
+                    label: 'liều duy trì',
+                    dosePerM2: 50,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần/ngày',
+                    note: 'hòa NaCl 0.9% (BẮT BUỘC) truyền 120 phút'
+                }
+            ]
+        },
+{
+            name: 'Meropenem',
+            packaging: '1000mg/lọ',
+            doses: [
+                {
+                    label: 'liều thường',
+                    dosePerKg: 20,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 3 lần/ngày',
+                    note: 'hòa NaCl 0.9% truyền 180p'
+                },
+                {
+                    label: 'liều cao', // Đổi lại thành 'liều thường' nếu bạn muốn giữ nguyên
+                    dosePerKg: 40,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 3 lần/ngày',
+                    note: 'hòa NaCl 0.9% truyền 180p'
+                }
+            ]
+        },
+        {
+            name: 'Vancomycin',
+            packaging: '1000mg/lọ',
+            doses: [
+                {
+                    label: 'liều',
+                    dosePerKg: 20,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 3 lần/ngày, MAX 4 lần/ngày',
+                    note: 'hòa NaCl 0.9% truyền 120p'
+                }
+            ]
+        },
+        {
+            name: 'Linezolid',
+            packaging: '600mg/túi',
+            doses: [
+                {
+                    label: 'liều',
+                    dosePerKg: 10,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 3 lần/ngày',
+                    note: 'truyền 60p'
+                }
+            ]
+        },
+        {
+            name: 'MORPHIN',
+            packaging: '10mg/lọ',
+            doses: [
+                {
+                    label: 'liều',
+                    dosePerKg: 0.01,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 4-6 lần/ngày',
+                    note: 'tiêm tĩnh mạch chậm'
+                }
+            ]
+        },
+        {
+            name: 'Amphot',
+            packaging: '50mg/lọ',
+            doses: [
+                {
+                    label: 'liều ban đầu',
+                    dosePerKg: 0.5,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần/ngày',
+                    note: 'hòa dung dịch glucose 5% đủ tỷ lệ 1mg:10ml  truyền tĩnh mạch 10h'
+                },
+                {
+                    label: 'liều nâng dần',
+                    dosePerKg: 0.75,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần/ngày',
+                    note: 'hòa dung dịch glucose 5% đủ tỷ lệ 1mg:10ml  truyền tĩnh mạch 10h'
+                },
+                {
+                    label: 'liều các lần sau',
+                    dosePerKg: 1,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần/ngày',
+                    note: 'hòa dung dịch glucose 5% đủ tỷ lệ 1mg:10ml  truyền tĩnh mạch 10h'
+                }
+            ]
+        },
         {
             name: 'Voriconazol',
             packaging: '200mg/Viên',
@@ -75,134 +205,30 @@ const DRUGS_CONFIG = [
                     note: 'truyền 90p'
                 }
             ]
-        },  
-  {
-    name: 'Caspofungin',
-    basis: 'm2', // Đánh dấu tính theo mét vuông da (bỏ trống sẽ mặc định tính theo kg)
-    packaging: '50mg/lọ',
-    doses: [
-      {
-        label: 'liều bolus',
-        dosePerM2: 70,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần duy nhất',
-        note: 'hòa NaCl 0.9% truyền 120p'
-      },
-      {
-        label: 'liều duy trì',
-        dosePerM2: 50,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần/ngày',
-        note: 'hòa NaCl 0.9% truyền 120p'
-      }
-    ]
-  },
-  {
-    name: 'Meropenem',
-    packaging: '1000mg/lọ',
-    doses: [
-      {
-        label: 'liều thường',
-        dosePerKg: 20,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 3 lần/ngày',
-        note: 'hòa NaCl 0.9% truyền 180p'
-      },
-      {
-        label: 'liều cao',
-        dosePerKg: 40,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 3 lần/ngày',
-        note: 'hòa NaCl 0.9% truyền 180p'
-      }
-    ]
-  },
-  {
-    name: 'Vancomycin',
-    packaging: '1000mg/lọ',
-    doses: [
-      {
-        label: 'liều',
-        dosePerKg: 20,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 3 lần/ngày',
-        note: 'hòa NaCl 0.9% truyền 120p'
-      }
-    ]
-  },
-  {
-    name: 'Linezolid',
-    packaging: '600mg/túi',
-    doses: [
-      {
-        label: 'liều',
-        dosePerKg: 10,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 3 lần/ngày',
-        note: 'truyền 60p'
-      }
-    ]
-  },
-  {
-    name: 'Amphotericin B',
-    packaging: '50mg/lọ',
-    doses: [
-      {
-        label: 'liều ban đầu',
-        dosePerKg: 0.5,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần/ngày',
-        note: 'hòa dung dịch glucose 5% đủ tỷ lệ 1mg:10ml, truyền tĩnh mạch 10h'
-      },
-      {
-        label: 'liều nâng dần',
-        dosePerKg: 0.75,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần/ngày',
-        note: 'hòa dung dịch glucose 5% đủ tỷ lệ 1mg:10ml, truyền tĩnh mạch 10h'
-      },
-      {
-        label: 'liều các lần sau',
-        dosePerKg: 1,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần/ngày',
-        note: 'hòa dung dịch glucose 5% đủ tỷ lệ 1mg:10ml, truyền tĩnh mạch 10h'
-      }
-    ]
-  },
-  {
-    name: 'Fluconazole',
-    packaging: '200mg/chai',
-    doses: [
-      {
-        label: 'liều nạp',
-        dosePerKg: 12,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần duy nhất',
-        note: 'truyền 60p'
-      },
-      {
-        label: 'liều duy trì',
-        dosePerKg: 6,
-        unit: 'mg',
-        maxDose: null,
-        freqText: 'x 1 lần/ngày',
-        note: 'truyền 60p'
-      }
-    ]
-  }
-];
-
+        },
+        {
+            name: 'Fluconazole',
+            packaging: '200mg/chai',
+            doses: [
+                {
+                    label: 'liều nạp',
+                    dosePerKg: 12,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần duy nhất',
+                    note: 'truyền 60p'
+                },
+                {
+                    label: 'liều duy trì',
+                    dosePerKg: 6,
+                    unit: 'mg',
+                    maxDose: null,
+                    freqText: 'x 1 lần/ngày',
+                    note: 'truyền 60p'
+                }
+            ]
+        }
+    ];
 // Tự động sắp xếp danh sách thuốc theo thứ tự A -> Z
 const SORTED_DRUGS = [...DRUGS_CONFIG].sort((a, b) =>
   a.name.localeCompare(b.name, 'vi', { sensitivity: 'base' })
