@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1796948547271,
+  "updatedAt": 1796948967256,
   "notes": [
+    {
+      "id": "sn_1796948966005_bsw9w",
+      "text": "Lên thuốc cho bệnh nhân Phạm Hoài An",
+      "rawText": "Lên thuốc phạm hoài an. Thanh Hưng thứ 2 xét nghiệm lại",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-11",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1796948966005_bsw9w",
+      "createdAt": 1796948966005,
+      "updatedAt": 1796948967022,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1796948967022_1_m1bp",
+      "text": "Thanh Hưng thứ 2 xét nghiệm lại",
+      "rawText": "Lên thuốc phạm hoài an. Thanh Hưng thứ 2 xét nghiệm lại",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-14",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1796948966005_bsw9w",
+      "createdAt": 1796948966005,
+      "updatedAt": 1796948967023,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796948543266_8lsax",
       "text": "Hytinon liều 10-20mg/kg",
