@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1796958351885,
+  "updatedAt": 1796959062210,
   "notes": [
     {
       "id": "sn_1796888455631_wven8",
@@ -1103,8 +1103,8 @@
       "aiParsed": false,
       "groupId": null,
       "createdAt": 1796271600533,
-      "updatedAt": 1796372889056,
-      "completed": false,
+      "updatedAt": 1796959059577,
+      "completed": true,
       "pinned": false
     },
     {
