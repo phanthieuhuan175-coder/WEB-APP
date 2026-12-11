@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1796949409824,
+  "updatedAt": 1796949412943,
   "notes": [
     {
       "id": "sn_1796949408597_vg9u7",
-      "text": "Bây giờ hẹn Thanh tuyền để chụp CT ngay sau ngày 30",
+      "text": "Hẹn Thanh Tuyền để chụp CT ngay sau ngày 30",
       "rawText": "Bây giờ hẹn Thanh tuyền để chụp CT ngay sau ngày 30",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-30",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1796949408597,
-      "updatedAt": 1796949408597,
+      "updatedAt": 1796949409882,
       "completed": false,
       "pinned": false
     },
