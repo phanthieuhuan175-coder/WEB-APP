@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796952365659,
+  "updatedAt": 1796952377172,
   "notes": [
+    {
+      "id": "sn_1796952376011_sstwy",
+      "text": "Thuốc nhã điển t3 tuần sau",
+      "rawText": "Thuốc nhã điển t3 tuần sau",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796952376011,
+      "updatedAt": 1796952376011,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796950971792_4bcyt",
       "text": "Thanh Tuyền nhờ bác sĩ trực xem công năng xét nghiệm",
