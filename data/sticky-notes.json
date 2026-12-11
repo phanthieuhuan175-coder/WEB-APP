@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796948054874,
+  "updatedAt": 1796948544441,
   "notes": [
+    {
+      "id": "sn_1796948543266_8lsax",
+      "text": "Hytinon liều 10-20mg/kg",
+      "rawText": "Hytinon liều 10-20mg/kg",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "study",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796948543266,
+      "updatedAt": 1796948544318,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796878649234_3fx7s",
       "text": "Acyclovir 80mg chia 4 lần x 5 ngày",
