@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796959288770,
+  "updatedAt": 1796959649248,
   "notes": [
+    {
+      "id": "sn_1796959646661_q91ks",
+      "text": "Gia Bảo ngày 15/12 không cần XN lại",
+      "rawText": "Gia Bảo ngày 15/12 không cần XN lại",
+      "patient": "HỒ THỊ THANH TUYỀN (VS2610902095)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796959646661,
+      "updatedAt": 1796959646661,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796888455631_wven8",
       "text": "Sáng mai có Gia Bảo vào làm tiền phẫu",
