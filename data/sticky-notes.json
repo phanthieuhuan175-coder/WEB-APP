@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796949099459,
+  "updatedAt": 1796949409824,
   "notes": [
+    {
+      "id": "sn_1796949408597_vg9u7",
+      "text": "Bây giờ hẹn Thanh tuyền để chụp CT ngay sau ngày 30",
+      "rawText": "Bây giờ hẹn Thanh tuyền để chụp CT ngay sau ngày 30",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796949408597,
+      "updatedAt": 1796949408597,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796949094337_dnan6",
       "text": "Nhã Điển thứ 2 xét nghiệm",
