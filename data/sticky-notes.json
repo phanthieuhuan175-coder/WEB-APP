@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796972541214,
+  "updatedAt": 1796972545482,
   "notes": [
+    {
+      "id": "sn_1796972544583_3osla",
+      "text": "Gia Bảo mai truyền máu",
+      "rawText": "Gia Bảo mai truyền máu",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796972544583,
+      "updatedAt": 1796972544583,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796964694650_vw7vf",
       "text": "Tiêu chuẩn ra viện Ma Khánh Quỳnh Như: Tiểu cầu đạt 25 mà không truyền máu trong 7 ngày trước. Bạch cầu 0.5 trong 3 ngày liên tiếp",
