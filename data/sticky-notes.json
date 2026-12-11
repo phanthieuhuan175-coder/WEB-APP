@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796975023822,
+  "updatedAt": 1796975034538,
   "notes": [
+    {
+      "id": "sn_1796975033038_0gi8q",
+      "text": "Mai xét nghiệm Thục Trinh",
+      "rawText": "MAi xn thục trinh",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-12",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1796975033038,
+      "updatedAt": 1796975034131,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796972544583_3osla",
       "text": "Gia Bảo mai truyền máu",
