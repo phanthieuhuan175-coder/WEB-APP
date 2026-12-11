@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1796948970515,
+  "updatedAt": 1796949096028,
   "notes": [
+    {
+      "id": "sn_1796949094337_dnan6",
+      "text": "Nhã Điển thứ 2 xét nghiệm",
+      "rawText": "Nhã Điển thứ 2 xét nghiệm, nếu ổn thì thứ 3 vào thuốc luôn",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-14",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1796949094337_dnan6",
+      "createdAt": 1796949094337,
+      "updatedAt": 1796949095681,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1796949095681_1_ieah",
+      "text": "Nhã Điển nếu ổn thì thứ 3 vào thuốc luôn",
+      "rawText": "Nhã Điển thứ 2 xét nghiệm, nếu ổn thì thứ 3 vào thuốc luôn",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-15",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1796949094337_dnan6",
+      "createdAt": 1796949094337,
+      "updatedAt": 1796949095682,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796948966005_bsw9w",
       "text": "Lên thuốc cho bệnh nhân Phạm Hoài An",
