@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1796962569499,
+  "updatedAt": 1796962576773,
   "notes": [
+    {
+      "id": "sn_1796962575974_gh99x",
+      "text": "Chiều nay lên thuốc nhã điển",
+      "rawText": "Chiều nay lên thuốc nhã điển",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1796962575974,
+      "updatedAt": 1796962575974,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796959383096_d8wjg",
       "text": "Hôm nay An Nhiên Vắc xin",
