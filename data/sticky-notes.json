@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797203877199,
+  "updatedAt": 1797203958429,
   "notes": [
+    {
+      "id": "sn_1797203949093_zsjjn",
+      "text": "Trần Trâm Anh: Chuyển qua Xạ",
+      "rawText": "Trần Trâm Anh hôm nay cho qua Xạ",
+      "patient": "TRẦN THỤC TRINH (VS2610959341)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-14",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1797203949093,
+      "updatedAt": 1797203956965,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1796895696702_457uj",
       "text": "Duy Khánh: Ra viện",
