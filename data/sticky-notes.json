@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1797211407250,
+  "updatedAt": 1797211414112,
   "notes": [
     {
       "id": "sn_1797211405649_t4sf1",
-      "text": "Minh nhật xong mũi vin 3 là chụp mri não",
+      "text": "Minh nhật xong mũi Vin 3 là chụp MRI não",
       "rawText": "Minh nhật xong mũi vin 3 là chụp mri não",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-15",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797211405649,
-      "updatedAt": 1797211405649,
+      "updatedAt": 1797211412803,
       "completed": false,
       "pinned": false
     },
