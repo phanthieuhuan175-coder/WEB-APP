@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797217615960,
+  "updatedAt": 1797219072650,
   "notes": [
+    {
+      "id": "sn_1797219072141_lksg7",
+      "text": "xem kháng sinh trúc mỹ",
+      "rawText": "xem kháng sinh trúc mỹ",
+      "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797219072141,
+      "updatedAt": 1797219072141,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797217607756_bhj2y",
       "text": "Nhã điển thiếu máu thì truyền, đủ thì cho siêu âm tim để mai vào thuốc",
