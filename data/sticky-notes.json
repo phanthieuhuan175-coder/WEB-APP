@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797207156475,
+  "updatedAt": 1797207166866,
   "notes": [
+    {
+      "id": "sn_1797207165663_ildwo",
+      "text": "Táu khám css: cmv realtime pcr",
+      "rawText": "Táu khám css: cmv realtime pcr",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797207165663,
+      "updatedAt": 1797207165663,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797206858220_89qvp",
       "text": "Hôm nay Nhật Minh Tố Như làm bệnh án ghép",
