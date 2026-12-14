@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1797233720064,
+  "updatedAt": 1797233733189,
   "notes": [
+    {
+      "id": "sn_1797233730334_05hrv",
+      "text": "Phạm Hoài An: Truyền máu",
+      "rawText": "Phạm Hoài An mai truyền máu, mai vào thuốv\\c",
+      "patient": "NGÔ QUANG LỘC (VS2610944915)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-15",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1797233730334_05hrv",
+      "createdAt": 1797233730334,
+      "updatedAt": 1797233732185,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1797233732185_1_6ld5",
+      "text": "Phạm Hoài An: Vào thuốc",
+      "rawText": "Phạm Hoài An mai truyền máu, mai vào thuốv\\c",
+      "patient": "NGÔ QUANG LỘC (VS2610944915)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-15",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1797233730334_05hrv",
+      "createdAt": 1797233730334,
+      "updatedAt": 1797233732186,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797208757323_04gmu",
       "text": "Thanh Hưng: Xét nghiệm",
