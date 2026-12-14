@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797216598870,
+  "updatedAt": 1797217615960,
   "notes": [
+    {
+      "id": "sn_1797217607756_bhj2y",
+      "text": "Nhã điển thiếu máu thì truyền, đủ thì cho siêu âm tim để mai vào thuốc",
+      "rawText": "Nhã điển thiếu máu thì truyền, đủ thì cho siêu âm tim để mai vào thuốc",
+      "patient": "NGÔ NGỌC THÀNH ĐẠT (VS2610988055)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797217607756,
+      "updatedAt": 1797217607756,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797214089817_ju4p0",
       "text": "Phung Bảo Hân hôm nay ra viện",
