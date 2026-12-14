@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797235741539,
+  "updatedAt": 1797236271188,
   "notes": [
+    {
+      "id": "sn_1797236260545_lmghk",
+      "text": "mai phcn hội chẩn singapore",
+      "rawText": "mai phcn hội chẩn singapore",
+      "patient": "HOÀNG NGUYÊN NHÃ ĐIỂN (VS2610975480)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797236260545,
+      "updatedAt": 1797236260545,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797229313959_ii3ul",
       "text": "Quân cần làm lại CSA hôm nay",
