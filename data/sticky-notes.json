@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797240527560,
+  "updatedAt": 1797240542400,
   "notes": [
+    {
+      "id": "sn_1797240541385_bva0l",
+      "text": "Yến nhi mai khám tai mũi họng, nay đánh 3 lọ adrenaline",
+      "rawText": "Yến nhi mai khám tai mũi họng, nay đánh 3 lọ adrenaline",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797240541385,
+      "updatedAt": 1797240541385,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797234667752_o0hhu",
       "text": "Nhật quân sửa dịch hoag etoposside 1000 truyền 4h",
