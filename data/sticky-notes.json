@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797211387565,
+  "updatedAt": 1797211407250,
   "notes": [
+    {
+      "id": "sn_1797211405649_t4sf1",
+      "text": "Minh nhật xong mũi vin 3 là chụp mri não",
+      "rawText": "Minh nhật xong mũi vin 3 là chụp mri não",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797211405649,
+      "updatedAt": 1797211405649,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797207165663_ildwo",
       "text": "Tái khám chăm sóc sức khỏe: cytomegalovirus realtime pcr",
