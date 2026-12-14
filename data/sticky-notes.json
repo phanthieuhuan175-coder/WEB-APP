@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797234647093,
+  "updatedAt": 1797234669065,
   "notes": [
+    {
+      "id": "sn_1797234667752_o0hhu",
+      "text": "Nhật quân sửa dịch hoag etoposside 1000 truyền 4h",
+      "rawText": "Nhật quân sửa dịch hoag etoposside 1000 truyền 4h",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1797234667752,
+      "updatedAt": 1797234668968,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797212149569_l0f5n",
       "text": "Tố Như nay xét nghiệm, nếu thiếu thì truyền máu để ngày 16 ra viện",
