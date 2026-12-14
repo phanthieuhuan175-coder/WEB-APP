@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "updatedAt": 1797207166866,
+  "updatedAt": 1797207170538,
   "notes": [
     {
       "id": "sn_1797207165663_ildwo",
-      "text": "Táu khám css: cmv realtime pcr",
+      "text": "Tái khám chăm sóc sức khỏe: cytomegalovirus realtime pcr",
       "rawText": "Táu khám css: cmv realtime pcr",
       "patient": "",
       "level": "blue",
@@ -12,10 +12,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797207165663,
-      "updatedAt": 1797207165663,
+      "updatedAt": 1797207166928,
       "completed": false,
       "pinned": false
     },
