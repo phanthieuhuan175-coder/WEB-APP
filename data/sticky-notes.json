@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797211518710,
+  "updatedAt": 1797212150861,
   "notes": [
+    {
+      "id": "sn_1797212149569_l0f5n",
+      "text": "Tố Như nay xét nghiệm, nếu thiếu thì truyền máu để 16 ra, ổn thì mai ra, tái khám sau 2 tuần (qua tháng 1)",
+      "rawText": "Tố Như nay xét nghiệm, nếu thiếu thì truyền máu để 16 ra, ổn thì mai ra, tái khám sau 2 tuần (qua tháng 1)",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797212149569,
+      "updatedAt": 1797212149569,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797211405649_t4sf1",
       "text": "Minh nhật xong mũi Vin 3 là chụp MRI não",
