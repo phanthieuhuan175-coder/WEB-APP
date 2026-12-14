@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797227576182,
+  "updatedAt": 1797229316038,
   "notes": [
+    {
+      "id": "sn_1797229313959_ii3ul",
+      "text": "Quân cần làm lại CSA hôm nay",
+      "rawText": "Quân cần làm lại CSA hôm nay",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797229313959,
+      "updatedAt": 1797229313959,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797223585764_paaf5",
       "text": "21/12 cô hoa đi đến hết tháng?",
