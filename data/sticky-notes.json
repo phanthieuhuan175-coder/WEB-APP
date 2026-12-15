@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "updatedAt": 1797299418702,
+  "updatedAt": 1797299422992,
   "notes": [
     {
       "id": "sn_1797299417380_kap1l",
-      "text": "Trần dương bảo ngọc đặt mốc hb 11",
+      "text": "Trần Dương Bảo Ngọc đặt mốc Hemoglobin 11",
       "rawText": "Trần dương bảo ngọc đặt mốc hb 11",
       "patient": "",
       "level": "blue",
@@ -12,10 +12,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797299417380,
-      "updatedAt": 1797299417380,
+      "updatedAt": 1797299421459,
       "completed": false,
       "pinned": false
     },
