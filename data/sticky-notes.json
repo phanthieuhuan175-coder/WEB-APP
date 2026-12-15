@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1797300515899,
+  "updatedAt": 1797300623970,
   "notes": [
     {
       "id": "sn_1797300511355_vi1ka",
-      "text": "Nguyễn Hoàng Anh - Nằm giường 501: Truyền máu bộ lọc, làm xét nghiệm HLA",
-      "rawText": "Nằm 501 truyền máu bộ lọc, làm hla. Cho kẽm men tiêu hoá. Mri 3t\nNguyễn hoàng anh",
+      "text": "Nguyễn Hoàng Ân - Nằm giường 501: Truyền máu bộ lọc, làm xét nghiệm HLA",
+      "rawText": "Nguyễn Hoàng Ân - Nằm giường 501: Truyền máu bộ lọc, làm xét nghiệm HLA",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": true,
+      "aiParsed": false,
       "groupId": "sn_1797300511355_vi1ka",
       "createdAt": 1797300511355,
-      "updatedAt": 1797300514404,
+      "updatedAt": 1797300622954,
       "completed": false,
       "pinned": false
     },
