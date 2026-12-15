@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797299422992,
+  "updatedAt": 1797299812122,
   "notes": [
+    {
+      "id": "sn_1797299810730_261ns",
+      "text": "Diệp bích nâng mốc hb 11",
+      "rawText": "Diệp bích nâng mốc hb 11",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797299810730,
+      "updatedAt": 1797299810730,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797299417380_kap1l",
       "text": "Trần Dương Bảo Ngọc đặt mốc Hemoglobin 11",
