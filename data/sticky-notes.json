@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797301666022,
+  "updatedAt": 1797301682035,
   "notes": [
+    {
+      "id": "sn_1797301675987_8nsbq",
+      "text": "\"búc:\" là port phòng ghép",
+      "rawText": "\"búc:\" là port phòng ghép",
+      "patient": "HOÀNG ANH QUÂN (VS2610992880)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "study",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1797301675987,
+      "updatedAt": 1797301681234,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797297854210_6z8e8",
       "text": "Hoàng Anh Quân: Vào làm csa",
