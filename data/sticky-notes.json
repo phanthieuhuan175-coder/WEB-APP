@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797299355493,
+  "updatedAt": 1797299418702,
   "notes": [
+    {
+      "id": "sn_1797299417380_kap1l",
+      "text": "Trần dương bảo ngọc đặt mốc hb 11",
+      "rawText": "Trần dương bảo ngọc đặt mốc hb 11",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797299417380,
+      "updatedAt": 1797299417380,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797299350313_smq0d",
       "text": "Tuấn truyền máu hôm nay",
