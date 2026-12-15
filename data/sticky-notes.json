@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797304942252,
+  "updatedAt": 1797304954098,
   "notes": [
+    {
+      "id": "sn_1797304952728_5q7fj",
+      "text": "Mai Hoàng ân ra viện",
+      "rawText": "Mai Hoàng ân ra viện",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797304952728,
+      "updatedAt": 1797304952728,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797300867587_iay1p",
       "text": "Nhã điển hôm nay cho chống nôn",
