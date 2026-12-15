@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1797300868887,
+  "updatedAt": 1797300873927,
   "notes": [
     {
       "id": "sn_1797300867587_iay1p",
@@ -10,12 +10,12 @@
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-15",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797300867587,
-      "updatedAt": 1797300867587,
+      "updatedAt": 1797300872723,
       "completed": false,
       "pinned": false
     },
