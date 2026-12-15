@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1797299352046,
+  "updatedAt": 1797299355493,
   "notes": [
     {
       "id": "sn_1797299350313_smq0d",
-      "text": "Tuấn truyền mâu hôm nay",
+      "text": "Tuấn truyền máu hôm nay",
       "rawText": "Tuấn truyền mâu hôm nay",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-15",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797299350313,
-      "updatedAt": 1797299350313,
+      "updatedAt": 1797299354278,
       "completed": false,
       "pinned": false
     },
