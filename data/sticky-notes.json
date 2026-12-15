@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1797322695763,
+  "updatedAt": 1797322700315,
   "notes": [
     {
       "id": "sn_1797301703673_8eosa",
@@ -2038,8 +2038,8 @@
       "aiParsed": true,
       "groupId": null,
       "createdAt": 1796952376011,
-      "updatedAt": 1796952377516,
-      "completed": false,
+      "updatedAt": 1797322696727,
+      "completed": true,
       "pinned": false
     },
     {
