@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797299238167,
+  "updatedAt": 1797299250507,
   "notes": [
+    {
+      "id": "sn_1797299249115_lh0uz",
+      "text": "Duy Hùng lần này tái khám 7 ngày",
+      "rawText": "Duy hùng lần này tái khám 7 ngày",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-22",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1797299249115,
+      "updatedAt": 1797299250234,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797240541385_bva0l",
       "text": "Yến nhi khám tai mũi họng",
