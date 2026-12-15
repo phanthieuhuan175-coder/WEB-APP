@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797299253564,
+  "updatedAt": 1797299352046,
   "notes": [
+    {
+      "id": "sn_1797299350313_smq0d",
+      "text": "Tuấn truyền mâu hôm nay",
+      "rawText": "Tuấn truyền mâu hôm nay",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797299350313,
+      "updatedAt": 1797299350313,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797299249115_lh0uz",
       "text": "Duy Hùng lần này tái khám 7 ngày",
