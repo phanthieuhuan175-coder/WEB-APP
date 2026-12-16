@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1797403449454,
+  "updatedAt": 1797404795259,
   "notes": [
+    {
+      "id": "sn_1797404761810_9vmqi",
+      "text": "Minh nhật: Tiêm Vin xong mai về",
+      "rawText": "Minh nhật tiêm vin xong mai về, khi nào vào tiêm vin tiếp thì hẹn",
+      "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": "2026-12-17",
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1797404761810_9vmqi",
+      "createdAt": 1797404761810,
+      "updatedAt": 1797404763000,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1797404763000_1_kcy0",
+      "text": "Minh nhật: Hẹn lịch khi nào vào tiêm Vin tiếp",
+      "rawText": "Minh nhật tiêm vin xong mai về, khi nào vào tiêm vin tiếp thì hẹn",
+      "patient": "LÊ THỊ TRÚC MỸ (VS2610930128)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": "sn_1797404761810_9vmqi",
+      "createdAt": 1797404761810,
+      "updatedAt": 1797404763001,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797301703673_8eosa",
       "text": "Đôn hoa là dạng cao hơn đoá hoa",
