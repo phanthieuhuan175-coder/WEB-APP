@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797384301554,
+  "updatedAt": 1797387864657,
   "notes": [
+    {
+      "id": "sn_1797387786589_oerx5",
+      "text": "hồ thị thanh tuyền sát D40 chụp cdha",
+      "rawText": "hồ thị thanh tuyền sát D40 chụp cdha",
+      "patient": "ĐẬU THỊ DIỆU NHI (VS2610937947)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797387786589,
+      "updatedAt": 1797387786589,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797236260545_lmghk",
       "text": "mai phcn hội chẩn singapore",
