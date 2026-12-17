@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1797467709166,
+  "updatedAt": 1797467712653,
   "notes": [
     {
       "id": "sn_1797467707778_o4ahl",
@@ -12,10 +12,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797467707778,
-      "updatedAt": 1797467707778,
+      "updatedAt": 1797467711491,
       "completed": false,
       "pinned": false
     },
