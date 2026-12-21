@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1797812389117,
+  "updatedAt": 1797817728047,
   "notes": [
+    {
+      "id": "sn_1797817605442_myyke",
+      "text": "Diệp bích cứ 7 ngày truyền không cần XN máu (?",
+      "rawText": "Diệp bích cứ 7 ngày truyền không cần XN máu (?",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797817605442,
+      "updatedAt": 1797817605442,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1797817491126_xiyhk",
+      "text": "Giá hạn mai làm CSA ctm(?",
+      "rawText": "Giá hạn mai làm CSA ctm(?",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797817491126,
+      "updatedAt": 1797817491126,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797812384166_n8ci4",
       "text": "Chimerism xét nghiệm ngày 30",
