@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1797818137958,
+  "updatedAt": 1797818141639,
   "notes": [
     {
       "id": "sn_1797818136928_exiqy",
@@ -12,10 +12,10 @@
       "category": "task",
       "dueDate": null,
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1797818136928,
-      "updatedAt": 1797818136928,
+      "updatedAt": 1797818138372,
       "completed": false,
       "pinned": false
     },
