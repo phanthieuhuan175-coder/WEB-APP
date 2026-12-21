@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797507423901,
+  "updatedAt": 1797812385656,
   "notes": [
+    {
+      "id": "sn_1797812384166_n8ci4",
+      "text": "Chimerism xét nghiệm ngày 30 60 90",
+      "rawText": "Chimerism xét nghiệm ngày 30 60 90",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "study",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": true,
+      "groupId": null,
+      "createdAt": 1797812384166,
+      "updatedAt": 1797812384166,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797467707778_o4ahl",
       "text": "Kim ngân cho VAC Tiếp w10",
