@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797828018160,
+  "updatedAt": 1797829175602,
   "notes": [
+    {
+      "id": "sn_1797829174176_1w7ij",
+      "text": "TÓM TẮT BỆNH ÁN NHẬT QUAN GỬI XẠ 2 HÔM NAY",
+      "rawText": "TÓM TẮT BỆNH ÁN NHẬT QUAN GỬI XẠ 2 HÔM NAY",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797829174176,
+      "updatedAt": 1797829174176,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797389327312_fblwy",
       "text": "hidrasec là thêm mã tiêu chảy",
