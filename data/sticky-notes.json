@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797817731494,
+  "updatedAt": 1797818137958,
   "notes": [
+    {
+      "id": "sn_1797818136928_exiqy",
+      "text": "Mình Nhật kê đơn clopheniramin",
+      "rawText": "Mình Nhật kê đơn clopheniramin",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797818136928,
+      "updatedAt": 1797818136928,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797817605442_myyke",
       "text": "Diệp bích cứ 7 ngày truyền không cần XN máu (?",
