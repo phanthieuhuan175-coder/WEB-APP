@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1797818141639,
+  "updatedAt": 1797818477195,
   "notes": [
+    {
+      "id": "sn_1797818476255_zjuy9",
+      "text": "Hôm nay ngọc Minh Minh xem hình dạng hồng câud",
+      "rawText": "Hôm nay ngọc Minh Minh xem hình dạng hồng câud",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1797818476255,
+      "updatedAt": 1797818476255,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797818136928_exiqy",
       "text": "Mình Nhật kê đơn clopheniramin",
