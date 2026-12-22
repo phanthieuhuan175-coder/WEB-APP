@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": 1797928897424,
+  "updatedAt": 1797928900862,
   "notes": [
     {
       "id": "sn_1797818476255_zjuy9",
@@ -355,8 +355,8 @@
       "aiParsed": true,
       "groupId": "sn_1797212149569_l0f5n",
       "createdAt": 1797212149569,
-      "updatedAt": 1797212151090,
-      "completed": false,
+      "updatedAt": 1797928900043,
+      "completed": true,
       "pinned": false
     },
     {
@@ -593,8 +593,8 @@
       "aiParsed": true,
       "groupId": "sn_1796949094337_dnan6",
       "createdAt": 1796949094337,
-      "updatedAt": 1796949095681,
-      "completed": false,
+      "updatedAt": 1797928900710,
+      "completed": true,
       "pinned": false
     },
     {
@@ -627,8 +627,8 @@
       "aiParsed": true,
       "groupId": "sn_1796948966005_bsw9w",
       "createdAt": 1796948966005,
-      "updatedAt": 1796948967023,
-      "completed": false,
+      "updatedAt": 1797928897526,
+      "completed": true,
       "pinned": false
     },
     {
