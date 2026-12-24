@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1798073681425,
+  "updatedAt": 1798075081480,
   "notes": [
+    {
+      "id": "sn_1798075076257_32xqt",
+      "text": "ngày mai Hùng Hiếu xét nghiệm",
+      "rawText": "ngày mai Hùng Hiếu xét nghiệm",
+      "patient": "HOÀNG ANH MINH (VS2611008855)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1798075076257,
+      "updatedAt": 1798075076257,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797409411620_8djx8",
       "text": "Hoàng Anh: Ra viện và đánh 1 MKUI VIN",
