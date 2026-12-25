@@ -1,7 +1,41 @@
 {
   "version": 3,
-  "updatedAt": 1798166011444,
+  "updatedAt": 1798166885846,
   "notes": [
+    {
+      "id": "sn_1798166535050_sifwn",
+      "text": "GIA HÂN T2 TK",
+      "rawText": "GIA HÂN T2 TK",
+      "patient": "HỒ GIA BẢO (VS2610988463)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1798166535050,
+      "updatedAt": 1798166535050,
+      "completed": false,
+      "pinned": false
+    },
+    {
+      "id": "sn_1798166183971_5vz9e",
+      "text": "làm HLA 2 người nhận hiến trước khi thu TBG",
+      "rawText": "làm HLA 2 người nhận hiến trước khi thu TBG",
+      "patient": "HOÀNG GIA HÂN (VS2611007706)",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1798166183971,
+      "updatedAt": 1798166183971,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797829174176_1w7ij",
       "text": "TÓM TẮT BỆNH ÁN NHẬT QUAN GỬI XẠ 2 HÔM NAY",
