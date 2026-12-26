@@ -1,21 +1,21 @@
 {
   "version": 3,
-  "updatedAt": 1798287371030,
+  "updatedAt": 1798287373950,
   "notes": [
     {
       "id": "sn_1798287369862_c6wbd",
-      "text": "Thục Trinh t2 truyền máu",
+      "text": "Thục Trinh thứ 2 truyền máu",
       "rawText": "Thục Trinh t2 truyền máu",
       "patient": "",
       "level": "blue",
       "intervalMs": 86400000,
       "category": "task",
-      "dueDate": null,
+      "dueDate": "2026-12-28",
       "dueTime": null,
-      "aiParsed": false,
+      "aiParsed": true,
       "groupId": null,
       "createdAt": 1798287369862,
-      "updatedAt": 1798287369862,
+      "updatedAt": 1798287371260,
       "completed": false,
       "pinned": false
     },
