@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1798287360071,
+  "updatedAt": 1798287371030,
   "notes": [
+    {
+      "id": "sn_1798287369862_c6wbd",
+      "text": "Thục Trinh t2 truyền máu",
+      "rawText": "Thục Trinh t2 truyền máu",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1798287369862,
+      "updatedAt": 1798287369862,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1797987597478_7g3lq",
       "text": "Ngọc Minh Minh truyền thải sắt",
