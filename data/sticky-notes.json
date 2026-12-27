@@ -1,7 +1,24 @@
 {
   "version": 3,
-  "updatedAt": 1798332611696,
+  "updatedAt": 1798332644064,
   "notes": [
+    {
+      "id": "sn_1798332643181_s7bw9",
+      "text": "Duy Khánh máu t2 thứ ba ra viện thứ 3 tuần sau nữa vào lại",
+      "rawText": "Duy Khánh máu t2 thứ ba ra viện thứ 3 tuần sau nữa vào lại",
+      "patient": "",
+      "level": "blue",
+      "intervalMs": 86400000,
+      "category": "task",
+      "dueDate": null,
+      "dueTime": null,
+      "aiParsed": false,
+      "groupId": null,
+      "createdAt": 1798332643181,
+      "updatedAt": 1798332643181,
+      "completed": false,
+      "pinned": false
+    },
     {
       "id": "sn_1798287369862_c6wbd",
       "text": "Thục Trinh thứ 2 truyền máu",
